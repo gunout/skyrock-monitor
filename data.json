@@ -1,14 +1,14 @@
 {
-  "genere_le": "2026-11-29T10:22:01.976568",
-  "genere_ts": 1795947721,
+  "genere_le": "2026-11-29T18:45:48.867703",
+  "genere_ts": 1795977948,
   "volume": {
-    "nb_diffusions": 1520,
-    "nb_artistes": 268,
-    "nb_titres": 310,
+    "nb_diffusions": 1525,
+    "nb_artistes": 272,
+    "nb_titres": 315,
     "premiere_date": "2026-09-28",
     "derniere_date": "2026-11-29",
-    "heures_antenne": 74.48,
-    "duree_moy_s": 176.4
+    "heures_antenne": 74.81,
+    "duree_moy_s": 176.6
   },
   "top_artistes": [
     {
@@ -329,7 +329,7 @@
     },
     {
       "heure": 18,
-      "nb_diffusions": 147
+      "nb_diffusions": 153
     },
     {
       "heure": 19,
@@ -665,14 +665,14 @@
     },
     {
       "date": "2026-11-29",
-      "nb_diffusions": 12,
-      "titres_differents": 11
+      "nb_diffusions": 18,
+      "titres_differents": 17
     }
   ],
   "semaine": [
     {
       "jour": "Dimanche",
-      "nb_diffusions": 267
+      "nb_diffusions": 273
     },
     {
       "jour": "Lundi",
@@ -1068,7 +1068,7 @@
     },
     {
       "annee": 2024,
-      "nb_diffusions": 98
+      "nb_diffusions": 99
     },
     {
       "annee": 2023,
@@ -1092,7 +1092,7 @@
     },
     {
       "annee": 2018,
-      "nb_diffusions": 33
+      "nb_diffusions": 34
     },
     {
       "annee": 2017,
@@ -1124,7 +1124,7 @@
     },
     {
       "annee": 2010,
-      "nb_diffusions": 6
+      "nb_diffusions": 7
     },
     {
       "annee": 2009,
@@ -1143,6 +1143,10 @@
       "nb_diffusions": 6
     },
     {
+      "annee": 2005,
+      "nb_diffusions": 1
+    },
+    {
       "annee": 2004,
       "nb_diffusions": 2
     },
@@ -1152,7 +1156,7 @@
     },
     {
       "annee": 2002,
-      "nb_diffusions": 2
+      "nb_diffusions": 3
     },
     {
       "annee": 2001,
@@ -1178,11 +1182,11 @@
   "explicit": [
     {
       "type_contenu": "Clean",
-      "nb": 777
+      "nb": 781
     },
     {
       "type_contenu": "Explicit",
-      "nb": 741
+      "nb": 742
     }
   ],
   "albums": [
@@ -1288,19 +1292,97 @@
     }
   ],
   "dernier_morceau": {
-    "titre": "J'assume",
-    "artistes": "RnBoi",
-    "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/9241e11f46444199f6627d1e9675df7c/250x250-000000-80-0-0.jpg",
-    "cover_uri": "https://media.skyrock.fm/covers/96/SKYC.4811232736746775296.3.0.jpg",
-    "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/4/3/3/0/433ee8c50458cb5060cda8d2be43d6de.mp3?hdnea=exp=1795948616~acl=/api/1/1/4/3/3/0/433ee8c50458cb5060cda8d2be43d6de.mp3*~data=user_id=0,application_id=42~hmac=eec38ea9a760722234dbd6b6955567a6b2d2ec9fba4bf0774a81f36dbc6dcc23",
+    "titre": "Du Rire Aux Larmes",
+    "artistes": null,
+    "cover_deezer": null,
+    "cover_uri": "https://media.skyrock.fm/covers/95/SKYC.4077715736419604295.4.0.jpg",
+    "preview_mp3": null,
     "date": "2026-11-29",
-    "heure": 10,
-    "album": "J'assume",
-    "annee": 2026,
-    "start_ts": 1795947625,
-    "end_ts": 1795947802
+    "heure": 18,
+    "album": null,
+    "annee": null,
+    "start_ts": 1795977541,
+    "end_ts": 1795977832
   },
   "derniers_morceaux": [
+    {
+      "titre": "Du Rire Aux Larmes",
+      "artistes": null,
+      "cover_deezer": null,
+      "cover_uri": "https://media.skyrock.fm/covers/95/SKYC.4077715736419604295.4.0.jpg",
+      "preview_mp3": null,
+      "date": "2026-11-29",
+      "heure": 18,
+      "album": null,
+      "annee": null,
+      "start_ts": 1795977541,
+      "end_ts": 1795977832
+    },
+    {
+      "titre": "Hot In Herre",
+      "artistes": "Nelly",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/632fa55096ecab62a0c2556fa9e958c1/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/78/SKYC.1557588236506963278.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/d/0/d0d9d55037e52c4b8e25b3c37582ed11.mp3?hdnea=exp=1795978842~acl=/api/1/1/d/0/d/0/d0d9d55037e52c4b8e25b3c37582ed11.mp3*~data=user_id=0,application_id=42~hmac=2f3bc9a59173e672dfcefffe241f89f154ceff27a6cc883230d9b5cde0178c28",
+      "date": "2026-11-29",
+      "heure": 18,
+      "album": "Nellyville",
+      "annee": 2002,
+      "start_ts": 1795977316,
+      "end_ts": 1795977544
+    },
+    {
+      "titre": "Truc de fou",
+      "artistes": "Tina Ly",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/b145a1731717558f34fe1b31cdd73cf9/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/54/SKYC.2342540605192534954.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/7/c/0/0/7c01a1e4c98ed2a76e58902b765ff241.mp3?hdnea=exp=1795978843~acl=/api/1/1/7/c/0/0/7c01a1e4c98ed2a76e58902b765ff241.mp3*~data=user_id=0,application_id=42~hmac=dbc7a74107add3f2af2a39679c30925bbef90e8283259c0d53a5f9c3b52fec77",
+      "date": "2026-11-29",
+      "heure": 18,
+      "album": "Truc de fou",
+      "annee": 2018,
+      "start_ts": 1795977044,
+      "end_ts": 1795977303
+    },
+    {
+      "titre": "Locked Up (feat. Zamdane)",
+      "artistes": "Madd",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/e5041bc0feb7d31fc64f0ea76a6b34c8/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/27/SKYC.8622637356461857327.6.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/4/0/5141f91e33744befa3b4339f8ecc71fe.mp3?hdnea=exp=1795978844~acl=/api/1/1/5/1/4/0/5141f91e33744befa3b4339f8ecc71fe.mp3*~data=user_id=0,application_id=42~hmac=94e3e9bb0260c5de90a222b1dba1e997140737a2a7d2672e9afcc0c61bff3474",
+      "date": "2026-11-29",
+      "heure": 18,
+      "album": "Sēnsus",
+      "annee": 2024,
+      "start_ts": 1795976803,
+      "end_ts": 1795977047
+    },
+    {
+      "titre": "La Puissance (Classic)",
+      "artistes": "Rohff",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/6d3ce103cdf409b49333e7530d11bf1c/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/66/SKYC.209869327389989166.2.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/d/b/f/0/dbf3961d3a7651d0b26a7d086f641540.mp3?hdnea=exp=1795978846~acl=/api/1/1/d/b/f/0/dbf3961d3a7651d0b26a7d086f641540.mp3*~data=user_id=0,application_id=42~hmac=035aba70f2717c557a7f97a56d6629652d6c31e8ed0ced5c73583f5e11db8591",
+      "date": "2026-11-29",
+      "heure": 18,
+      "album": "Au-Delà De Mes Limites",
+      "annee": 2005,
+      "start_ts": 1795976558,
+      "end_ts": 1795976803
+    },
+    {
+      "titre": "How We Do (Album Version)",
+      "artistes": "Blackstreet",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/082af9375ef08338968b35574f43957f/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/45/SKYC.7866396650962523145.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/0/0/4804f71a2dc074397a0190a736c622c2.mp3?hdnea=exp=1795978847~acl=/api/1/1/4/8/0/0/4804f71a2dc074397a0190a736c622c2.mp3*~data=user_id=0,application_id=42~hmac=a64063f71a1dc8531ae3cd425c082845a746eea63b7570878fb621b48785b883",
+      "date": "2026-11-29",
+      "heure": 18,
+      "album": "Level II",
+      "annee": 2010,
+      "start_ts": 1795976336,
+      "end_ts": 1795976563
+    },
     {
       "titre": "J'assume",
       "artistes": "RnBoi",
@@ -1352,84 +1434,6 @@
       "annee": 2026,
       "start_ts": 1795946763,
       "end_ts": 1795946946
-    },
-    {
-      "titre": "SEXY NANA (Radio Edit)",
-      "artistes": "Rusky",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/ec99c020974e3940ca957ed89a381158/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/42/SKYC.194667556941226942.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/5/0/915387ad378ebd448cc0cddfacf27c86.mp3?hdnea=exp=1795948619~acl=/api/1/1/9/1/5/0/915387ad378ebd448cc0cddfacf27c86.mp3*~data=user_id=0,application_id=42~hmac=8807479e6cf79936216c5134bce1ddbcf0e7d3b0bb9810fc4a6214395c0e54fd",
-      "date": "2026-11-29",
-      "heure": 10,
-      "album": "SEXY NANA (Radio Edit)",
-      "annee": 2026,
-      "start_ts": 1795946611,
-      "end_ts": 1795946763
-    },
-    {
-      "titre": "Nouméa",
-      "artistes": "Jok'air",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/cc955a784400d5d6bc116853f5eccc42/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/30/SKYC.4440650806627134530.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/2/7/7/0/2774dec72adb914fd158ad1a0f9b5428.mp3?hdnea=exp=1795948620~acl=/api/1/1/2/7/7/0/2774dec72adb914fd158ad1a0f9b5428.mp3*~data=user_id=0,application_id=42~hmac=0d63f8e9943004622dc775c30f74969c3d34f790fc843dfabddda1f80e2db96b",
-      "date": "2026-11-29",
-      "heure": 9,
-      "album": "Nouméa",
-      "annee": 2026,
-      "start_ts": 1795946391,
-      "end_ts": 1795946615
-    },
-    {
-      "titre": "melodrama",
-      "artistes": "disiz",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/f2d340d41d5612ed3d875e64c300c732/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/48/SKYC.166476573695678448.7.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/0/0/7b0a0bb479cc5badd57186349606d69b.mp3?hdnea=exp=1795919373~acl=/api/1/1/7/b/0/0/7b0a0bb479cc5badd57186349606d69b.mp3*~data=user_id=0,application_id=42~hmac=9e370e2af1c64e55fa76e4c065d72c87eaef680e2f205aa3d12a20d6416e683a",
-      "date": "2026-11-29",
-      "heure": 2,
-      "album": "melodrama",
-      "annee": 2025,
-      "start_ts": 1795918369,
-      "end_ts": 1795918543
-    },
-    {
-      "titre": "we can't be friends (wait for your love) – string version",
-      "artistes": "Ariana Grande",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/5ea9d350f7540604d9da8f4ee7afaa61/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/43/SKYC.2267716068848168843.58.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/2/6/9/0/26953359e30d9d0de13a1001336645a4.mp3?hdnea=exp=1795919374~acl=/api/1/1/2/6/9/0/26953359e30d9d0de13a1001336645a4.mp3*~data=user_id=0,application_id=42~hmac=f4fe22d1dde410ea1657e68f581f5fb4caa229fdedc92d7b1212dea691af2271",
-      "date": "2026-11-29",
-      "heure": 2,
-      "album": "we can't be friends (wait for your love)",
-      "annee": 2024,
-      "start_ts": 1795918154,
-      "end_ts": 1795918372
-    },
-    {
-      "titre": "Billie Jean (In the style of Breaking Benjamin)",
-      "artistes": "Anthony Vincent",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/39c631d1d03ae8458baef4b03f7516a6/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/51/SKYC.4891653077722099351.8.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/e/0/24e56115c059a871937ca936d69aa0ab.mp3?hdnea=exp=1795919375~acl=/api/1/1/2/4/e/0/24e56115c059a871937ca936d69aa0ab.mp3*~data=user_id=0,application_id=42~hmac=5f9b31203b212cef522758b2f4a863eb195ec1c53c05abea6b262d3495bfea7d",
-      "date": "2026-11-29",
-      "heure": 2,
-      "album": "Billie Jean (In the style of Breaking Benjamin)",
-      "annee": 2022,
-      "start_ts": 1795917869,
-      "end_ts": 1795918155
-    },
-    {
-      "titre": "Maladie",
-      "artistes": "Mauvais djo",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/d739900fb556aa2e72a8f01e12f8b3eb/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/77/SKYC.7971299723176749977.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/0/e/9/0/0e92fe589cbcca9bd888da8153ab158a.mp3?hdnea=exp=1795919376~acl=/api/1/1/0/e/9/0/0e92fe589cbcca9bd888da8153ab158a.mp3*~data=user_id=0,application_id=42~hmac=87ea102ab152dfb9052940fae4477af864a619ce100eccb5896f3ce861f40db4",
-      "date": "2026-11-29",
-      "heure": 2,
-      "album": "Maladie",
-      "annee": 2026,
-      "start_ts": 1795917689,
-      "end_ts": 1795917875
     }
   ]
 }
