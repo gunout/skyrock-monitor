@@ -1,27 +1,27 @@
 {
-  "genere_le": "2026-11-29T18:45:48.867703",
-  "genere_ts": 1795977948,
+  "genere_le": "2026-11-30T00:50:14.264904",
+  "genere_ts": 1795999814,
   "volume": {
-    "nb_diffusions": 1525,
-    "nb_artistes": 272,
-    "nb_titres": 315,
+    "nb_diffusions": 1531,
+    "nb_artistes": 273,
+    "nb_titres": 316,
     "premiere_date": "2026-09-28",
-    "derniere_date": "2026-11-29",
-    "heures_antenne": 74.81,
-    "duree_moy_s": 176.6
+    "derniere_date": "2026-11-30",
+    "heures_antenne": 75.13,
+    "duree_moy_s": 176.7
   },
   "top_artistes": [
     {
       "artistes": "Tiakola",
-      "nb_diffusions": 88,
+      "nb_diffusions": 89,
       "titres_differents": 3,
-      "minutes_antenne": 248.6
+      "minutes_antenne": 251.2
     },
     {
       "artistes": "Vacra",
-      "nb_diffusions": 67,
+      "nb_diffusions": 68,
       "titres_differents": 1,
-      "minutes_antenne": 185.3
+      "minutes_antenne": 188.1
     },
     {
       "artistes": "KAROL G",
@@ -108,6 +108,12 @@
       "minutes_antenne": 74.5
     },
     {
+      "artistes": "DJ Jordan MasterBoy",
+      "nb_diffusions": 30,
+      "titres_differents": 1,
+      "minutes_antenne": 73.0
+    },
+    {
       "artistes": "L2B",
       "nb_diffusions": 25,
       "titres_differents": 2,
@@ -120,12 +126,6 @@
       "minutes_antenne": 72.4
     },
     {
-      "artistes": "DJ Jordan MasterBoy",
-      "nb_diffusions": 29,
-      "titres_differents": 1,
-      "minutes_antenne": 70.6
-    },
-    {
       "artistes": "Bouss",
       "nb_diffusions": 25,
       "titres_differents": 1,
@@ -136,20 +136,20 @@
     {
       "artistes": "Vacra",
       "titre": "Fille à Papa",
-      "nb_diffusions": 67,
-      "minutes_antenne": 185.3
+      "nb_diffusions": 68,
+      "minutes_antenne": 188.1
+    },
+    {
+      "artistes": "Tiakola",
+      "titre": "Mélo Décalé",
+      "nb_diffusions": 61,
+      "minutes_antenne": 153.8
     },
     {
       "artistes": "Leto",
       "titre": "Pineapple",
       "nb_diffusions": 60,
       "minutes_antenne": 157.1
-    },
-    {
-      "artistes": "Tiakola",
-      "titre": "Mélo Décalé",
-      "nb_diffusions": 60,
-      "minutes_antenne": 151.2
     },
     {
       "artistes": "Timal",
@@ -200,16 +200,16 @@
       "minutes_antenne": 86.3
     },
     {
+      "artistes": "DJ Jordan MasterBoy",
+      "titre": "La petasse",
+      "nb_diffusions": 30,
+      "minutes_antenne": 73.0
+    },
+    {
       "artistes": "Jok'air",
       "titre": "Nouméa",
       "nb_diffusions": 30,
       "minutes_antenne": 112.0
-    },
-    {
-      "artistes": "DJ Jordan MasterBoy",
-      "titre": "La petasse",
-      "nb_diffusions": 29,
-      "minutes_antenne": 70.6
     },
     {
       "artistes": "PLK",
@@ -257,7 +257,7 @@
   "heures": [
     {
       "heure": 0,
-      "nb_diffusions": 132
+      "nb_diffusions": 138
     },
     {
       "heure": 1,
@@ -667,6 +667,11 @@
       "date": "2026-11-29",
       "nb_diffusions": 18,
       "titres_differents": 17
+    },
+    {
+      "date": "2026-11-30",
+      "nb_diffusions": 6,
+      "titres_differents": 6
     }
   ],
   "semaine": [
@@ -676,7 +681,7 @@
     },
     {
       "jour": "Lundi",
-      "nb_diffusions": 180
+      "nb_diffusions": 186
     },
     {
       "jour": "Mardi",
@@ -702,15 +707,15 @@
   "recurrents": [
     {
       "artistes": "Tiakola",
-      "nb_jours": 49,
-      "nb_diffusions": 88,
-      "minutes": 248.6
+      "nb_jours": 50,
+      "nb_diffusions": 89,
+      "minutes": 251.2
     },
     {
       "artistes": "Vacra",
-      "nb_jours": 45,
-      "nb_diffusions": 67,
-      "minutes": 185.3
+      "nb_jours": 46,
+      "nb_diffusions": 68,
+      "minutes": 188.1
     },
     {
       "artistes": "Leto",
@@ -791,16 +796,16 @@
       "minutes": 121.1
     },
     {
+      "artistes": "DJ Jordan MasterBoy",
+      "nb_jours": 21,
+      "nb_diffusions": 30,
+      "minutes": 73.0
+    },
+    {
       "artistes": "Bouss",
       "nb_jours": 21,
       "nb_diffusions": 25,
       "minutes": 70.0
-    },
-    {
-      "artistes": "DJ Jordan MasterBoy",
-      "nb_jours": 20,
-      "nb_diffusions": 29,
-      "minutes": 70.6
     },
     {
       "artistes": "Lil Gianni",
@@ -825,14 +830,14 @@
     {
       "artistes": "Vacra",
       "titre": "Fille à Papa",
-      "nb_jours": 45,
-      "nb_diffusions": 67
+      "nb_jours": 46,
+      "nb_diffusions": 68
     },
     {
       "artistes": "Tiakola",
       "titre": "Mélo Décalé",
-      "nb_jours": 42,
-      "nb_diffusions": 60
+      "nb_jours": 43,
+      "nb_diffusions": 61
     },
     {
       "artistes": "Leto",
@@ -901,16 +906,16 @@
       "nb_diffusions": 30
     },
     {
+      "artistes": "DJ Jordan MasterBoy",
+      "titre": "La petasse",
+      "nb_jours": 21,
+      "nb_diffusions": 30
+    },
+    {
       "artistes": "Bouss",
       "titre": "Cote à la hausse",
       "nb_jours": 21,
       "nb_diffusions": 25
-    },
-    {
-      "artistes": "DJ Jordan MasterBoy",
-      "titre": "La petasse",
-      "nb_jours": 20,
-      "nb_diffusions": 29
     },
     {
       "artistes": "Lil Gianni",
@@ -931,16 +936,16 @@
       "nb_diffusions": 23
     },
     {
+      "artistes": "Christophe Maé",
+      "titre": "On s'attache",
+      "nb_jours": 18,
+      "nb_diffusions": 21
+    },
+    {
       "artistes": "disiz",
       "titre": "melodrama",
       "nb_jours": 18,
       "nb_diffusions": 20
-    },
-    {
-      "artistes": "L2B",
-      "titre": "CYBERTESLA",
-      "nb_jours": 17,
-      "nb_diffusions": 24
     }
   ],
   "diversifies": [
@@ -972,7 +977,7 @@
     {
       "artistes": "Tiakola",
       "nb_titres_differents": 3,
-      "nb_diffusions": 88
+      "nb_diffusions": 89
     },
     {
       "artistes": "KAROL G",
@@ -1060,7 +1065,7 @@
   "annees": [
     {
       "annee": 2026,
-      "nb_diffusions": 904
+      "nb_diffusions": 906
     },
     {
       "annee": 2025,
@@ -1068,7 +1073,7 @@
     },
     {
       "annee": 2024,
-      "nb_diffusions": 99
+      "nb_diffusions": 101
     },
     {
       "annee": 2023,
@@ -1076,7 +1081,7 @@
     },
     {
       "annee": 2022,
-      "nb_diffusions": 106
+      "nb_diffusions": 107
     },
     {
       "annee": 2021,
@@ -1136,7 +1141,7 @@
     },
     {
       "annee": 2007,
-      "nb_diffusions": 23
+      "nb_diffusions": 24
     },
     {
       "annee": 2006,
@@ -1182,18 +1187,18 @@
   "explicit": [
     {
       "type_contenu": "Clean",
-      "nb": 781
+      "nb": 783
     },
     {
       "type_contenu": "Explicit",
-      "nb": 742
+      "nb": 746
     }
   ],
   "albums": [
     {
       "album": "Fille à Papa",
       "artistes": "Vacra",
-      "nb_diffusions": 67
+      "nb_diffusions": 68
     },
     {
       "album": "Pineapple",
@@ -1203,7 +1208,7 @@
     {
       "album": "Mélo Décalé",
       "artistes": "Tiakola",
-      "nb_diffusions": 60
+      "nb_diffusions": 61
     },
     {
       "album": "Sicario",
@@ -1253,7 +1258,7 @@
     {
       "album": "La petasse",
       "artistes": "DJ Jordan MasterBoy",
-      "nb_diffusions": 29
+      "nb_diffusions": 30
     },
     {
       "album": "Grand Garçon",
@@ -1292,19 +1297,97 @@
     }
   ],
   "dernier_morceau": {
-    "titre": "Du Rire Aux Larmes",
-    "artistes": null,
-    "cover_deezer": null,
-    "cover_uri": "https://media.skyrock.fm/covers/95/SKYC.4077715736419604295.4.0.jpg",
-    "preview_mp3": null,
-    "date": "2026-11-29",
-    "heure": 18,
-    "album": null,
-    "annee": null,
-    "start_ts": 1795977541,
-    "end_ts": 1795977832
+    "titre": "Fille à Papa",
+    "artistes": "Vacra",
+    "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/82913d7ecc1098214160f256ac7bc0a1/250x250-000000-80-0-0.jpg",
+    "cover_uri": "https://media.skyrock.fm/covers/70/SKYC.7319706733645831170.3.0.jpg",
+    "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/9/0/b79deba190903c900940fb9ab9b8ef9f.mp3?hdnea=exp=1796000706~acl=/api/1/1/b/7/9/0/b79deba190903c900940fb9ab9b8ef9f.mp3*~data=user_id=0,application_id=42~hmac=bdf51a96c30a2e21f04f013f29ce16002d8e7218f17973dfa51579ed131ccfc4",
+    "date": "2026-11-30",
+    "heure": 0,
+    "album": "Fille à Papa",
+    "annee": 2026,
+    "start_ts": 1795999729,
+    "end_ts": 1795999895
   },
   "derniers_morceaux": [
+    {
+      "titre": "Fille à Papa",
+      "artistes": "Vacra",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/82913d7ecc1098214160f256ac7bc0a1/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/70/SKYC.7319706733645831170.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/9/0/b79deba190903c900940fb9ab9b8ef9f.mp3?hdnea=exp=1796000706~acl=/api/1/1/b/7/9/0/b79deba190903c900940fb9ab9b8ef9f.mp3*~data=user_id=0,application_id=42~hmac=bdf51a96c30a2e21f04f013f29ce16002d8e7218f17973dfa51579ed131ccfc4",
+      "date": "2026-11-30",
+      "heure": 0,
+      "album": "Fille à Papa",
+      "annee": 2026,
+      "start_ts": 1795999729,
+      "end_ts": 1795999895
+    },
+    {
+      "titre": "MISS LILY'S",
+      "artistes": "Dinos",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/238473dfc9bfcf31de2d5ee3e09d31d1/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/76/SKYC.5702265027962426676.2.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/e/0/24e323aaeb2cdca33b3bf811e6d319a5.mp3?hdnea=exp=1796000707~acl=/api/1/1/2/4/e/0/24e323aaeb2cdca33b3bf811e6d319a5.mp3*~data=user_id=0,application_id=42~hmac=56b86056df7f726bf5602d90606abf2ec07216f16aab2c70e96b8301543520b8",
+      "date": "2026-11-30",
+      "heure": 0,
+      "album": "KINTSUGI",
+      "annee": 2024,
+      "start_ts": 1795999397,
+      "end_ts": 1795999591
+    },
+    {
+      "titre": "Billie Jean (In the style of Breaking Benjamin)",
+      "artistes": "Anthony Vincent",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/39c631d1d03ae8458baef4b03f7516a6/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/51/SKYC.4891653077722099351.8.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/e/0/24e56115c059a871937ca936d69aa0ab.mp3?hdnea=exp=1796000709~acl=/api/1/1/2/4/e/0/24e56115c059a871937ca936d69aa0ab.mp3*~data=user_id=0,application_id=42~hmac=e536a211bdb85343ecc7673e0cc10ee974d45f585135c136a2b5a1f0095e0107",
+      "date": "2026-11-30",
+      "heure": 0,
+      "album": "Billie Jean (In the style of Breaking Benjamin)",
+      "annee": 2022,
+      "start_ts": 1795999117,
+      "end_ts": 1795999403
+    },
+    {
+      "titre": "La petasse",
+      "artistes": "DJ Jordan MasterBoy",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/a22dbeb051bdb7f890c4ad7b56a1e6f5/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/20/SKYC.4472939190264101520.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/f/6/0/0/f6009395114d245c0befd93e87f6279f.mp3?hdnea=exp=1796000710~acl=/api/1/1/f/6/0/0/f6009395114d245c0befd93e87f6279f.mp3*~data=user_id=0,application_id=42~hmac=cae99e0238af56c43d2b99651378ec600faa0f734f5a3d6e72ad91ac6b8cf72f",
+      "date": "2026-11-30",
+      "heure": 0,
+      "album": "La petasse",
+      "annee": 2024,
+      "start_ts": 1795998971,
+      "end_ts": 1795999117
+    },
+    {
+      "titre": "On s'attache",
+      "artistes": "Christophe Maé",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/213be29ac257cea4f89698f4e13b7b75/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/08/SKYC.1328374514479473608.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/d/0/f2d9b052b061ce0bb8f68169ccf7b718.mp3?hdnea=exp=1796000711~acl=/api/1/1/f/2/d/0/f2d9b052b061ce0bb8f68169ccf7b718.mp3*~data=user_id=0,application_id=42~hmac=8951b3a583e338ef865b637844891feb2fb3d1e14e96ad00d7df950d12df0ab9",
+      "date": "2026-11-30",
+      "heure": 0,
+      "album": "Mon paradis",
+      "annee": 2007,
+      "start_ts": 1795998782,
+      "end_ts": 1795998972
+    },
+    {
+      "titre": "Mélo Décalé",
+      "artistes": "Tiakola",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/90f92f4883003958f33ac69decc15deb/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/41/SKYC.6643135837901240041.7.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/d/3/4/0/d346aeb4b079a3ae79a6a049da930e73.mp3?hdnea=exp=1796000712~acl=/api/1/1/d/3/4/0/d346aeb4b079a3ae79a6a049da930e73.mp3*~data=user_id=0,application_id=42~hmac=d83e4c1f9e9272111ed5fb3c91543a06abc56afc6131144c4342ff2ada7af497",
+      "date": "2026-11-30",
+      "heure": 0,
+      "album": "Mélo Décalé",
+      "annee": 2026,
+      "start_ts": 1795998612,
+      "end_ts": 1795998763
+    },
     {
       "titre": "Du Rire Aux Larmes",
       "artistes": null,
@@ -1356,84 +1439,6 @@
       "annee": 2024,
       "start_ts": 1795976803,
       "end_ts": 1795977047
-    },
-    {
-      "titre": "La Puissance (Classic)",
-      "artistes": "Rohff",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/6d3ce103cdf409b49333e7530d11bf1c/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/66/SKYC.209869327389989166.2.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/d/b/f/0/dbf3961d3a7651d0b26a7d086f641540.mp3?hdnea=exp=1795978846~acl=/api/1/1/d/b/f/0/dbf3961d3a7651d0b26a7d086f641540.mp3*~data=user_id=0,application_id=42~hmac=035aba70f2717c557a7f97a56d6629652d6c31e8ed0ced5c73583f5e11db8591",
-      "date": "2026-11-29",
-      "heure": 18,
-      "album": "Au-Delà De Mes Limites",
-      "annee": 2005,
-      "start_ts": 1795976558,
-      "end_ts": 1795976803
-    },
-    {
-      "titre": "How We Do (Album Version)",
-      "artistes": "Blackstreet",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/082af9375ef08338968b35574f43957f/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/45/SKYC.7866396650962523145.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/0/0/4804f71a2dc074397a0190a736c622c2.mp3?hdnea=exp=1795978847~acl=/api/1/1/4/8/0/0/4804f71a2dc074397a0190a736c622c2.mp3*~data=user_id=0,application_id=42~hmac=a64063f71a1dc8531ae3cd425c082845a746eea63b7570878fb621b48785b883",
-      "date": "2026-11-29",
-      "heure": 18,
-      "album": "Level II",
-      "annee": 2010,
-      "start_ts": 1795976336,
-      "end_ts": 1795976563
-    },
-    {
-      "titre": "J'assume",
-      "artistes": "RnBoi",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/9241e11f46444199f6627d1e9675df7c/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/96/SKYC.4811232736746775296.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/4/3/3/0/433ee8c50458cb5060cda8d2be43d6de.mp3?hdnea=exp=1795948616~acl=/api/1/1/4/3/3/0/433ee8c50458cb5060cda8d2be43d6de.mp3*~data=user_id=0,application_id=42~hmac=eec38ea9a760722234dbd6b6955567a6b2d2ec9fba4bf0774a81f36dbc6dcc23",
-      "date": "2026-11-29",
-      "heure": 10,
-      "album": "J'assume",
-      "annee": 2026,
-      "start_ts": 1795947625,
-      "end_ts": 1795947802
-    },
-    {
-      "titre": "BIR HAKEIM",
-      "artistes": null,
-      "cover_deezer": null,
-      "cover_uri": "https://media.skyrock.fm/covers/41/SKYC.5196177112305583441.3.0.jpg",
-      "preview_mp3": null,
-      "date": "2026-11-29",
-      "heure": 10,
-      "album": null,
-      "annee": null,
-      "start_ts": 1795947135,
-      "end_ts": 1795947369
-    },
-    {
-      "titre": "Maladie",
-      "artistes": "Mauvais djo",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/d739900fb556aa2e72a8f01e12f8b3eb/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/77/SKYC.7971299723176749977.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/0/e/9/0/0e92fe589cbcca9bd888da8153ab158a.mp3?hdnea=exp=1795948617~acl=/api/1/1/0/e/9/0/0e92fe589cbcca9bd888da8153ab158a.mp3*~data=user_id=0,application_id=42~hmac=a0695162c2a065813090b8890b2d55a8c0f453ceb019a7b89d733a27857bccf4",
-      "date": "2026-11-29",
-      "heure": 10,
-      "album": "Maladie",
-      "annee": 2026,
-      "start_ts": 1795946948,
-      "end_ts": 1795947134
-    },
-    {
-      "titre": "ca chauffe",
-      "artistes": "Gentlemen côté",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/47000cac2a3b78a00446e5dc1467fac3/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/45/SKYC.6190894445093729345.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/a/f/e/0/afe50681a4eac6ca8994225b17d9a8fe.mp3?hdnea=exp=1795948618~acl=/api/1/1/a/f/e/0/afe50681a4eac6ca8994225b17d9a8fe.mp3*~data=user_id=0,application_id=42~hmac=9fb483b107569e70bba51fa0adffa917fdc74a3eb992b545309c3f13b2ddd03d",
-      "date": "2026-11-29",
-      "heure": 10,
-      "album": "second souffle",
-      "annee": 2026,
-      "start_ts": 1795946763,
-      "end_ts": 1795946946
     }
   ]
 }

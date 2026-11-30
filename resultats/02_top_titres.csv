@@ -1,7 +1,7 @@
 ﻿artistes,titre,nb_diffusions,minutes_antenne
-Vacra,Fille à Papa,67,185.3
+Vacra,Fille à Papa,68,188.1
+Tiakola,Mélo Décalé,61,153.8
 Leto,Pineapple,60,157.1
-Tiakola,Mélo Décalé,60,151.2
 Timal,Sicario,56,134.1
 KAROL G,BbY WOW,42,156.1
 GIMS,VIVE LA MONNAIE,41,122.3
@@ -11,8 +11,8 @@ RnBoi,J'assume,34,100.4
 Apache 207,Loser,31,112.6
 Niska,Allo Doudou,31,86.3
 Jok'air,Nouméa,30,112.0
+DJ Jordan MasterBoy,La petasse,30,73.0
 PLK,Pocahontas,29,78.3
-DJ Jordan MasterBoy,La petasse,29,70.6
 Lil Gianni,"Séminaire (feat. Soushimada, Shivas & Machi)",27,67.5
 Bouss,Cote à la hausse,25,70.0
 L2B,CYBERTESLA,24,69.6
@@ -20,7 +20,7 @@ Tiakola,La Nocturne,23,82.8
 Le Crime,Bodycount,22,55.0
 Gambi,RENÉ CAOVILLA,22,48.1
 Mauvais djo,Wagyu,22,41.1
-Christophe Maé,On s'attache,20,63.3
+Christophe Maé,On s'attache,21,66.5
 disiz,melodrama,20,58.0
 Aya Nakamura,Sexy Nana,20,50.6
 Chris Cornell,Billie Jean,19,90.6
@@ -79,6 +79,7 @@ Moha La Squale,Pas comme eux,3,7.3
 RK,Lola,3,7.2
 Jul,Gros dégun,3,6.0
 Michael Jackson,Billie Jean,2,9.5
+Anthony Vincent,Billie Jean (In the style of Breaking Benjamin),2,9.5
 Bardcore,The Real Slim Shady (Medieval Version),2,9.3
 Macklemore,Can't Hold Us (feat. Ray Dalton),2,8.5
 Stingray,If I Were a Boy (In the Style of Beyoncé),2,8.2
@@ -133,7 +134,6 @@ Mattie,Wagyu,2,4.0
 Justin Timberlake,What Goes Around...Comes Around (Radio Edit),1,5.1
 Doc Gynéco,Viens voir le docteur (Version alternative; Nouveau mix 2016),1,5.1
 MD DJ,Killing Me Softly (Extended),1,4.8
-Anthony Vincent,Billie Jean (In the style of Breaking Benjamin),1,4.8
 reezy,DILEMMA,1,4.7
 The Notorious B.I.G.,"Nasty Girl (feat. Diddy, Nelly, Jagged Edge & Avery Storm) (2007 Remaster)",1,4.7
 Fitness Nation,The Real Slim Shady,1,4.7
@@ -244,6 +244,7 @@ Niska,Réseaux,1,3.2
 Ninho,OCÉAN DE PROBLÈMES,1,3.2
 Ninho,La vie qu'on mène,1,3.2
 KATSEYE,Gabriela,1,3.2
+Dinos,MISS LILY'S,1,3.2
 David Guetta,Beautiful People,1,3.2
 Conor Maynard,Heartbreak Anniversary,1,3.2
 Amel Z,DÁKITI (Remix Version),1,3.2
