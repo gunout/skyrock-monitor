@@ -1,21 +1,21 @@
 {
-  "genere_le": "2026-11-30T00:50:14.264904",
-  "genere_ts": 1795999814,
+  "genere_le": "2026-11-30T09:05:57.278679",
+  "genere_ts": 1796029557,
   "volume": {
-    "nb_diffusions": 1531,
+    "nb_diffusions": 1536,
     "nb_artistes": 273,
     "nb_titres": 316,
     "premiere_date": "2026-09-28",
     "derniere_date": "2026-11-30",
-    "heures_antenne": 75.13,
+    "heures_antenne": 75.38,
     "duree_moy_s": 176.7
   },
   "top_artistes": [
     {
       "artistes": "Tiakola",
-      "nb_diffusions": 89,
+      "nb_diffusions": 90,
       "titres_differents": 3,
-      "minutes_antenne": 251.2
+      "minutes_antenne": 254.8
     },
     {
       "artistes": "Vacra",
@@ -36,16 +36,16 @@
       "minutes_antenne": 157.1
     },
     {
+      "artistes": "Timal",
+      "nb_diffusions": 57,
+      "titres_differents": 1,
+      "minutes_antenne": 136.5
+    },
+    {
       "artistes": "GIMS",
       "nb_diffusions": 45,
       "titres_differents": 5,
       "minutes_antenne": 134.9
-    },
-    {
-      "artistes": "Timal",
-      "nb_diffusions": 56,
-      "titres_differents": 1,
-      "minutes_antenne": 134.1
     },
     {
       "artistes": "Jok'air",
@@ -67,15 +67,15 @@
     },
     {
       "artistes": "Rusky",
-      "nb_diffusions": 41,
+      "nb_diffusions": 42,
       "titres_differents": 1,
-      "minutes_antenne": 103.8
+      "minutes_antenne": 106.4
     },
     {
       "artistes": "RnBoi",
-      "nb_diffusions": 34,
+      "nb_diffusions": 35,
       "titres_differents": 1,
-      "minutes_antenne": 100.4
+      "minutes_antenne": 103.4
     },
     {
       "artistes": "Mauvais djo",
@@ -103,9 +103,9 @@
     },
     {
       "artistes": "Tame Impala",
-      "nb_diffusions": 22,
+      "nb_diffusions": 23,
       "titres_differents": 3,
-      "minutes_antenne": 74.5
+      "minutes_antenne": 78.2
     },
     {
       "artistes": "DJ Jordan MasterBoy",
@@ -154,8 +154,8 @@
     {
       "artistes": "Timal",
       "titre": "Sicario",
-      "nb_diffusions": 56,
-      "minutes_antenne": 134.1
+      "nb_diffusions": 57,
+      "minutes_antenne": 136.5
     },
     {
       "artistes": "KAROL G",
@@ -164,28 +164,28 @@
       "minutes_antenne": 156.1
     },
     {
+      "artistes": "Rusky",
+      "titre": "SEXY NANA (Radio Edit)",
+      "nb_diffusions": 42,
+      "minutes_antenne": 106.4
+    },
+    {
       "artistes": "GIMS",
       "titre": "VIVE LA MONNAIE",
       "nb_diffusions": 41,
       "minutes_antenne": 122.3
     },
     {
-      "artistes": "Rusky",
-      "titre": "SEXY NANA (Radio Edit)",
-      "nb_diffusions": 41,
-      "minutes_antenne": 103.8
+      "artistes": "RnBoi",
+      "titre": "J'assume",
+      "nb_diffusions": 35,
+      "minutes_antenne": 103.4
     },
     {
       "artistes": "Slimane",
       "titre": "Maladie",
       "nb_diffusions": 35,
       "minutes_antenne": 108.5
-    },
-    {
-      "artistes": "RnBoi",
-      "titre": "J'assume",
-      "nb_diffusions": 34,
-      "minutes_antenne": 100.4
     },
     {
       "artistes": "Apache 207",
@@ -238,8 +238,8 @@
     {
       "artistes": "Tiakola",
       "titre": "La Nocturne",
-      "nb_diffusions": 23,
-      "minutes_antenne": 82.8
+      "nb_diffusions": 24,
+      "minutes_antenne": 86.4
     },
     {
       "artistes": "Gambi",
@@ -289,11 +289,11 @@
     },
     {
       "heure": 8,
-      "nb_diffusions": 58
+      "nb_diffusions": 62
     },
     {
       "heure": 9,
-      "nb_diffusions": 60
+      "nb_diffusions": 62
     },
     {
       "heure": 10,
@@ -670,8 +670,8 @@
     },
     {
       "date": "2026-11-30",
-      "nb_diffusions": 6,
-      "titres_differents": 6
+      "nb_diffusions": 12,
+      "titres_differents": 12
     }
   ],
   "semaine": [
@@ -681,7 +681,7 @@
     },
     {
       "jour": "Lundi",
-      "nb_diffusions": 186
+      "nb_diffusions": 192
     },
     {
       "jour": "Mardi",
@@ -708,8 +708,8 @@
     {
       "artistes": "Tiakola",
       "nb_jours": 50,
-      "nb_diffusions": 89,
-      "minutes": 251.2
+      "nb_diffusions": 90,
+      "minutes": 254.8
     },
     {
       "artistes": "Vacra",
@@ -725,9 +725,9 @@
     },
     {
       "artistes": "Timal",
-      "nb_jours": 37,
-      "nb_diffusions": 56,
-      "minutes": 134.1
+      "nb_jours": 38,
+      "nb_diffusions": 57,
+      "minutes": 136.5
     },
     {
       "artistes": "KAROL G",
@@ -749,15 +749,15 @@
     },
     {
       "artistes": "Rusky",
-      "nb_jours": 29,
-      "nb_diffusions": 41,
-      "minutes": 103.8
+      "nb_jours": 30,
+      "nb_diffusions": 42,
+      "minutes": 106.4
     },
     {
       "artistes": "RnBoi",
-      "nb_jours": 28,
-      "nb_diffusions": 34,
-      "minutes": 100.4
+      "nb_jours": 29,
+      "nb_diffusions": 35,
+      "minutes": 103.4
     },
     {
       "artistes": "Slimane",
@@ -814,16 +814,16 @@
       "minutes": 67.5
     },
     {
+      "artistes": "Tame Impala",
+      "nb_jours": 19,
+      "nb_diffusions": 23,
+      "minutes": 78.2
+    },
+    {
       "artistes": "L2B",
       "nb_jours": 18,
       "nb_diffusions": 25,
       "minutes": 72.5
-    },
-    {
-      "artistes": "Tame Impala",
-      "nb_jours": 18,
-      "nb_diffusions": 22,
-      "minutes": 74.5
     }
   ],
   "titres_recurrents": [
@@ -848,8 +848,8 @@
     {
       "artistes": "Timal",
       "titre": "Sicario",
-      "nb_jours": 37,
-      "nb_diffusions": 56
+      "nb_jours": 38,
+      "nb_diffusions": 57
     },
     {
       "artistes": "KAROL G",
@@ -860,14 +860,14 @@
     {
       "artistes": "Rusky",
       "titre": "SEXY NANA (Radio Edit)",
-      "nb_jours": 29,
-      "nb_diffusions": 41
+      "nb_jours": 30,
+      "nb_diffusions": 42
     },
     {
       "artistes": "RnBoi",
       "titre": "J'assume",
-      "nb_jours": 28,
-      "nb_diffusions": 34
+      "nb_jours": 29,
+      "nb_diffusions": 35
     },
     {
       "artistes": "GIMS",
@@ -924,16 +924,16 @@
       "nb_diffusions": 27
     },
     {
+      "artistes": "Tiakola",
+      "titre": "La Nocturne",
+      "nb_jours": 20,
+      "nb_diffusions": 24
+    },
+    {
       "artistes": "Gambi",
       "titre": "RENÉ CAOVILLA",
       "nb_jours": 20,
       "nb_diffusions": 22
-    },
-    {
-      "artistes": "Tiakola",
-      "titre": "La Nocturne",
-      "nb_jours": 19,
-      "nb_diffusions": 23
     },
     {
       "artistes": "Christophe Maé",
@@ -977,7 +977,7 @@
     {
       "artistes": "Tiakola",
       "nb_titres_differents": 3,
-      "nb_diffusions": 89
+      "nb_diffusions": 90
     },
     {
       "artistes": "KAROL G",
@@ -997,7 +997,7 @@
     {
       "artistes": "Tame Impala",
       "nb_titres_differents": 3,
-      "nb_diffusions": 22
+      "nb_diffusions": 23
     },
     {
       "artistes": "Guy2bezbar",
@@ -1065,11 +1065,11 @@
   "annees": [
     {
       "annee": 2026,
-      "nb_diffusions": 906
+      "nb_diffusions": 910
     },
     {
       "annee": 2025,
-      "nb_diffusions": 151
+      "nb_diffusions": 152
     },
     {
       "annee": 2024,
@@ -1187,11 +1187,11 @@
   "explicit": [
     {
       "type_contenu": "Clean",
-      "nb": 783
+      "nb": 785
     },
     {
       "type_contenu": "Explicit",
-      "nb": 746
+      "nb": 749
     }
   ],
   "albums": [
@@ -1213,7 +1213,12 @@
     {
       "album": "Sicario",
       "artistes": "Timal",
-      "nb_diffusions": 59
+      "nb_diffusions": 60
+    },
+    {
+      "album": "SEXY NANA (Radio Edit)",
+      "artistes": "Rusky",
+      "nb_diffusions": 42
     },
     {
       "album": "NO ME ARREPIENTO DE SENTIR TANTO",
@@ -1226,19 +1231,14 @@
       "nb_diffusions": 41
     },
     {
-      "album": "SEXY NANA (Radio Edit)",
-      "artistes": "Rusky",
-      "nb_diffusions": 41
+      "album": "J'assume",
+      "artistes": "RnBoi",
+      "nb_diffusions": 35
     },
     {
       "album": "Chroniques d’un cupidon",
       "artistes": "Slimane",
       "nb_diffusions": 35
-    },
-    {
-      "album": "J'assume",
-      "artistes": "RnBoi",
-      "nb_diffusions": 34
     },
     {
       "album": "Loser",
@@ -1261,14 +1261,14 @@
       "nb_diffusions": 30
     },
     {
-      "album": "Grand Garçon",
-      "artistes": "PLK",
+      "album": "WpointM",
+      "artistes": "Tiakola",
       "nb_diffusions": 29
     },
     {
-      "album": "WpointM",
-      "artistes": "Tiakola",
-      "nb_diffusions": 28
+      "album": "Grand Garçon",
+      "artistes": "PLK",
+      "nb_diffusions": 29
     },
     {
       "album": "SAMPLEMAKER",
@@ -1297,19 +1297,97 @@
     }
   ],
   "dernier_morceau": {
-    "titre": "Fille à Papa",
-    "artistes": "Vacra",
-    "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/82913d7ecc1098214160f256ac7bc0a1/250x250-000000-80-0-0.jpg",
-    "cover_uri": "https://media.skyrock.fm/covers/70/SKYC.7319706733645831170.3.0.jpg",
-    "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/9/0/b79deba190903c900940fb9ab9b8ef9f.mp3?hdnea=exp=1796000706~acl=/api/1/1/b/7/9/0/b79deba190903c900940fb9ab9b8ef9f.mp3*~data=user_id=0,application_id=42~hmac=bdf51a96c30a2e21f04f013f29ce16002d8e7218f17973dfa51579ed131ccfc4",
+    "titre": "La Nocturne",
+    "artistes": "Tiakola",
+    "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/20e710fb1b502101b9ec74833e66a310/250x250-000000-80-0-0.jpg",
+    "cover_uri": "https://media.skyrock.fm/covers/22/SKYC.4567783254480385322.3.0.jpg",
+    "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/1/0/3812110da121f185f1ea9a12ef6bf0af.mp3?hdnea=exp=1796030450~acl=/api/1/1/3/8/1/0/3812110da121f185f1ea9a12ef6bf0af.mp3*~data=user_id=0,application_id=42~hmac=a63cbb2e23f03be5539eca2a6cd120d5e0b91be5f2278d291170016dda648f06",
     "date": "2026-11-30",
-    "heure": 0,
-    "album": "Fille à Papa",
+    "heure": 9,
+    "album": "WpointM",
     "annee": 2026,
-    "start_ts": 1795999729,
-    "end_ts": 1795999895
+    "start_ts": 1796029520,
+    "end_ts": 1796029736
   },
   "derniers_morceaux": [
+    {
+      "titre": "La Nocturne",
+      "artistes": "Tiakola",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/20e710fb1b502101b9ec74833e66a310/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/22/SKYC.4567783254480385322.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/1/0/3812110da121f185f1ea9a12ef6bf0af.mp3?hdnea=exp=1796030450~acl=/api/1/1/3/8/1/0/3812110da121f185f1ea9a12ef6bf0af.mp3*~data=user_id=0,application_id=42~hmac=a63cbb2e23f03be5539eca2a6cd120d5e0b91be5f2278d291170016dda648f06",
+      "date": "2026-11-30",
+      "heure": 9,
+      "album": "WpointM",
+      "annee": 2026,
+      "start_ts": 1796029520,
+      "end_ts": 1796029736
+    },
+    {
+      "titre": "Sicario",
+      "artistes": "Timal",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/52ddc33db9967d6b66af15bdba0f92a5/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/29/SKYC.7982467215912131829.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/f/0/55f5e7d733a0b09a061f74f052528080.mp3?hdnea=exp=1796030451~acl=/api/1/1/5/5/f/0/55f5e7d733a0b09a061f74f052528080.mp3*~data=user_id=0,application_id=42~hmac=fe08fa479f4fe2e6ccff5067511ab152c21f67a69b22898693c23da3dee910de",
+      "date": "2026-11-30",
+      "heure": 9,
+      "album": "Sicario",
+      "annee": 2026,
+      "start_ts": 1796029367,
+      "end_ts": 1796029511
+    },
+    {
+      "titre": "J'assume",
+      "artistes": "RnBoi",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/9241e11f46444199f6627d1e9675df7c/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/96/SKYC.4811232736746775296.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/4/3/3/0/433ee8c50458cb5060cda8d2be43d6de.mp3?hdnea=exp=1796030453~acl=/api/1/1/4/3/3/0/433ee8c50458cb5060cda8d2be43d6de.mp3*~data=user_id=0,application_id=42~hmac=9542432e5e2178a8142744a7f7aec3e9f35e4cc26cca4b652cbae78204da3809",
+      "date": "2026-11-30",
+      "heure": 8,
+      "album": "J'assume",
+      "annee": 2026,
+      "start_ts": 1796029190,
+      "end_ts": 1796029367
+    },
+    {
+      "titre": "Loser",
+      "artistes": "Tame Impala",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/23b006b2e956536d97612847bbd7a3b7/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/46/SKYC.4107718472277867946.419.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/3/0/e531a8ca8fc64fd95ca48eb1997e9cd5.mp3?hdnea=exp=1796030454~acl=/api/1/1/e/5/3/0/e531a8ca8fc64fd95ca48eb1997e9cd5.mp3*~data=user_id=0,application_id=42~hmac=9ac21a88d11e33e0a8fcd4e2f68357143210fd07b63de97c488f95a0f863d33b",
+      "date": "2026-11-30",
+      "heure": 8,
+      "album": "Deadbeat",
+      "annee": 2025,
+      "start_ts": 1796028932,
+      "end_ts": 1796029150
+    },
+    {
+      "titre": "SEXY NANA (Radio Edit)",
+      "artistes": "Rusky",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/ec99c020974e3940ca957ed89a381158/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/42/SKYC.194667556941226942.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/5/0/915387ad378ebd448cc0cddfacf27c86.mp3?hdnea=exp=1796030455~acl=/api/1/1/9/1/5/0/915387ad378ebd448cc0cddfacf27c86.mp3*~data=user_id=0,application_id=42~hmac=eba2050fe9b8ef4141c81eca5759893bd560848306b4bf3e7de3db675ae82550",
+      "date": "2026-11-30",
+      "heure": 8,
+      "album": "SEXY NANA (Radio Edit)",
+      "annee": 2026,
+      "start_ts": 1796028777,
+      "end_ts": 1796028929
+    },
+    {
+      "titre": "Uber",
+      "artistes": null,
+      "cover_deezer": null,
+      "cover_uri": "https://media.skyrock.fm/covers/77/SKYC.3458461539972457577.7.0.jpg",
+      "preview_mp3": null,
+      "date": "2026-11-30",
+      "heure": 8,
+      "album": null,
+      "annee": null,
+      "start_ts": 1796028649,
+      "end_ts": 1796028770
+    },
     {
       "titre": "Fille à Papa",
       "artistes": "Vacra",
@@ -1361,84 +1439,6 @@
       "annee": 2024,
       "start_ts": 1795998971,
       "end_ts": 1795999117
-    },
-    {
-      "titre": "On s'attache",
-      "artistes": "Christophe Maé",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/213be29ac257cea4f89698f4e13b7b75/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/08/SKYC.1328374514479473608.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/d/0/f2d9b052b061ce0bb8f68169ccf7b718.mp3?hdnea=exp=1796000711~acl=/api/1/1/f/2/d/0/f2d9b052b061ce0bb8f68169ccf7b718.mp3*~data=user_id=0,application_id=42~hmac=8951b3a583e338ef865b637844891feb2fb3d1e14e96ad00d7df950d12df0ab9",
-      "date": "2026-11-30",
-      "heure": 0,
-      "album": "Mon paradis",
-      "annee": 2007,
-      "start_ts": 1795998782,
-      "end_ts": 1795998972
-    },
-    {
-      "titre": "Mélo Décalé",
-      "artistes": "Tiakola",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/90f92f4883003958f33ac69decc15deb/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/41/SKYC.6643135837901240041.7.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/d/3/4/0/d346aeb4b079a3ae79a6a049da930e73.mp3?hdnea=exp=1796000712~acl=/api/1/1/d/3/4/0/d346aeb4b079a3ae79a6a049da930e73.mp3*~data=user_id=0,application_id=42~hmac=d83e4c1f9e9272111ed5fb3c91543a06abc56afc6131144c4342ff2ada7af497",
-      "date": "2026-11-30",
-      "heure": 0,
-      "album": "Mélo Décalé",
-      "annee": 2026,
-      "start_ts": 1795998612,
-      "end_ts": 1795998763
-    },
-    {
-      "titre": "Du Rire Aux Larmes",
-      "artistes": null,
-      "cover_deezer": null,
-      "cover_uri": "https://media.skyrock.fm/covers/95/SKYC.4077715736419604295.4.0.jpg",
-      "preview_mp3": null,
-      "date": "2026-11-29",
-      "heure": 18,
-      "album": null,
-      "annee": null,
-      "start_ts": 1795977541,
-      "end_ts": 1795977832
-    },
-    {
-      "titre": "Hot In Herre",
-      "artistes": "Nelly",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/632fa55096ecab62a0c2556fa9e958c1/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/78/SKYC.1557588236506963278.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/d/0/d0d9d55037e52c4b8e25b3c37582ed11.mp3?hdnea=exp=1795978842~acl=/api/1/1/d/0/d/0/d0d9d55037e52c4b8e25b3c37582ed11.mp3*~data=user_id=0,application_id=42~hmac=2f3bc9a59173e672dfcefffe241f89f154ceff27a6cc883230d9b5cde0178c28",
-      "date": "2026-11-29",
-      "heure": 18,
-      "album": "Nellyville",
-      "annee": 2002,
-      "start_ts": 1795977316,
-      "end_ts": 1795977544
-    },
-    {
-      "titre": "Truc de fou",
-      "artistes": "Tina Ly",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/b145a1731717558f34fe1b31cdd73cf9/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/54/SKYC.2342540605192534954.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/7/c/0/0/7c01a1e4c98ed2a76e58902b765ff241.mp3?hdnea=exp=1795978843~acl=/api/1/1/7/c/0/0/7c01a1e4c98ed2a76e58902b765ff241.mp3*~data=user_id=0,application_id=42~hmac=dbc7a74107add3f2af2a39679c30925bbef90e8283259c0d53a5f9c3b52fec77",
-      "date": "2026-11-29",
-      "heure": 18,
-      "album": "Truc de fou",
-      "annee": 2018,
-      "start_ts": 1795977044,
-      "end_ts": 1795977303
-    },
-    {
-      "titre": "Locked Up (feat. Zamdane)",
-      "artistes": "Madd",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/e5041bc0feb7d31fc64f0ea76a6b34c8/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/27/SKYC.8622637356461857327.6.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/4/0/5141f91e33744befa3b4339f8ecc71fe.mp3?hdnea=exp=1795978844~acl=/api/1/1/5/1/4/0/5141f91e33744befa3b4339f8ecc71fe.mp3*~data=user_id=0,application_id=42~hmac=94e3e9bb0260c5de90a222b1dba1e997140737a2a7d2672e9afcc0c61bff3474",
-      "date": "2026-11-29",
-      "heure": 18,
-      "album": "Sēnsus",
-      "annee": 2024,
-      "start_ts": 1795976803,
-      "end_ts": 1795977047
     }
   ]
 }
