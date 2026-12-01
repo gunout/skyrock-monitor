@@ -1,14 +1,14 @@
 {
-  "genere_le": "2026-11-30T22:22:04.148018",
-  "genere_ts": 1796077324,
+  "genere_le": "2026-12-01T10:58:46.547700",
+  "genere_ts": 1796122726,
   "volume": {
-    "nb_diffusions": 1540,
+    "nb_diffusions": 1543,
     "nb_artistes": 274,
-    "nb_titres": 317,
+    "nb_titres": 319,
     "premiere_date": "2026-09-28",
-    "derniere_date": "2026-11-30",
-    "heures_antenne": 75.56,
-    "duree_moy_s": 176.6
+    "derniere_date": "2026-12-01",
+    "heures_antenne": 75.71,
+    "duree_moy_s": 176.7
   },
   "top_artistes": [
     {
@@ -73,9 +73,9 @@
     },
     {
       "artistes": "RnBoi",
-      "nb_diffusions": 35,
+      "nb_diffusions": 36,
       "titres_differents": 1,
-      "minutes_antenne": 103.4
+      "minutes_antenne": 106.3
     },
     {
       "artistes": "Mauvais djo",
@@ -108,16 +108,16 @@
       "minutes_antenne": 78.2
     },
     {
+      "artistes": "L2B",
+      "nb_diffusions": 26,
+      "titres_differents": 3,
+      "minutes_antenne": 75.3
+    },
+    {
       "artistes": "DJ Jordan MasterBoy",
       "nb_diffusions": 30,
       "titres_differents": 1,
       "minutes_antenne": 73.0
-    },
-    {
-      "artistes": "L2B",
-      "nb_diffusions": 25,
-      "titres_differents": 2,
-      "minutes_antenne": 72.5
     },
     {
       "artistes": "Gambi",
@@ -178,8 +178,8 @@
     {
       "artistes": "RnBoi",
       "titre": "J'assume",
-      "nb_diffusions": 35,
-      "minutes_antenne": 103.4
+      "nb_diffusions": 36,
+      "minutes_antenne": 106.3
     },
     {
       "artistes": "Slimane",
@@ -297,7 +297,7 @@
     },
     {
       "heure": 10,
-      "nb_diffusions": 55
+      "nb_diffusions": 61
     },
     {
       "heure": 11,
@@ -672,6 +672,11 @@
       "date": "2026-11-30",
       "nb_diffusions": 18,
       "titres_differents": 18
+    },
+    {
+      "date": "2026-12-01",
+      "nb_diffusions": 6,
+      "titres_differents": 6
     }
   ],
   "semaine": [
@@ -685,7 +690,7 @@
     },
     {
       "jour": "Mardi",
-      "nb_diffusions": 304
+      "nb_diffusions": 310
     },
     {
       "jour": "Mercredi",
@@ -755,9 +760,9 @@
     },
     {
       "artistes": "RnBoi",
-      "nb_jours": 29,
-      "nb_diffusions": 35,
-      "minutes": 103.4
+      "nb_jours": 30,
+      "nb_diffusions": 36,
+      "minutes": 106.3
     },
     {
       "artistes": "Slimane",
@@ -814,16 +819,16 @@
       "minutes": 67.5
     },
     {
+      "artistes": "L2B",
+      "nb_jours": 19,
+      "nb_diffusions": 26,
+      "minutes": 75.3
+    },
+    {
       "artistes": "Tame Impala",
       "nb_jours": 19,
       "nb_diffusions": 23,
       "minutes": 78.2
-    },
-    {
-      "artistes": "L2B",
-      "nb_jours": 18,
-      "nb_diffusions": 25,
-      "minutes": 72.5
     }
   ],
   "titres_recurrents": [
@@ -866,8 +871,8 @@
     {
       "artistes": "RnBoi",
       "titre": "J'assume",
-      "nb_jours": 29,
-      "nb_diffusions": 35
+      "nb_jours": 30,
+      "nb_diffusions": 36
     },
     {
       "artistes": "GIMS",
@@ -995,6 +1000,11 @@
       "nb_diffusions": 26
     },
     {
+      "artistes": "L2B",
+      "nb_titres_differents": 3,
+      "nb_diffusions": 26
+    },
+    {
       "artistes": "Tame Impala",
       "nb_titres_differents": 3,
       "nb_diffusions": 23
@@ -1040,11 +1050,6 @@
       "nb_diffusions": 30
     },
     {
-      "artistes": "L2B",
-      "nb_titres_differents": 2,
-      "nb_diffusions": 25
-    },
-    {
       "artistes": "Bad Bunny",
       "nb_titres_differents": 2,
       "nb_diffusions": 20
@@ -1065,7 +1070,7 @@
   "annees": [
     {
       "annee": 2026,
-      "nb_diffusions": 914
+      "nb_diffusions": 916
     },
     {
       "annee": 2025,
@@ -1081,7 +1086,7 @@
     },
     {
       "annee": 2022,
-      "nb_diffusions": 107
+      "nb_diffusions": 108
     },
     {
       "annee": 2021,
@@ -1187,11 +1192,11 @@
   "explicit": [
     {
       "type_contenu": "Clean",
-      "nb": 786
+      "nb": 787
     },
     {
       "type_contenu": "Explicit",
-      "nb": 752
+      "nb": 754
     }
   ],
   "albums": [
@@ -1233,7 +1238,7 @@
     {
       "album": "J'assume",
       "artistes": "RnBoi",
-      "nb_diffusions": 35
+      "nb_diffusions": 36
     },
     {
       "album": "Chroniques d’un cupidon",
@@ -1297,19 +1302,97 @@
     }
   ],
   "dernier_morceau": {
-    "titre": "Pineapple",
-    "artistes": "Leto",
-    "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/49628c81881f67a76bab8b8f22133b31/250x250-000000-80-0-0.jpg",
-    "cover_uri": "https://media.skyrock.fm/covers/53/SKYC.3457561682975328453.3.0.jpg",
-    "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/f/f/d/0/ffdeda604a5f3ee6e15fca04a8daf263.mp3?hdnea=exp=1796078217~acl=/api/1/1/f/f/d/0/ffdeda604a5f3ee6e15fca04a8daf263.mp3*~data=user_id=0,application_id=42~hmac=7d4364762a18abf4f95e9ee46497cf8b28b4200a6dc5688a50623e494a7d2171",
-    "date": "2026-11-30",
-    "heure": 21,
-    "album": "Pineapple",
-    "annee": 2026,
-    "start_ts": 1796075838,
-    "end_ts": 1796075995
+    "titre": "Flower In A Hurricane [From GTAVI: Original Score]",
+    "artistes": null,
+    "cover_deezer": null,
+    "cover_uri": "https://media.skyrock.fm/covers/51/SKYC.8734521391952668751.3.0.jpg",
+    "preview_mp3": null,
+    "date": "2026-12-01",
+    "heure": 10,
+    "album": null,
+    "annee": null,
+    "start_ts": 1796122611,
+    "end_ts": 1796122786
   },
   "derniers_morceaux": [
+    {
+      "titre": "Flower In A Hurricane [From GTAVI: Original Score]",
+      "artistes": null,
+      "cover_deezer": null,
+      "cover_uri": "https://media.skyrock.fm/covers/51/SKYC.8734521391952668751.3.0.jpg",
+      "preview_mp3": null,
+      "date": "2026-12-01",
+      "heure": 10,
+      "album": null,
+      "annee": null,
+      "start_ts": 1796122611,
+      "end_ts": 1796122786
+    },
+    {
+      "titre": "J'assume",
+      "artistes": "RnBoi",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/9241e11f46444199f6627d1e9675df7c/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/96/SKYC.4811232736746775296.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/4/3/3/0/433ee8c50458cb5060cda8d2be43d6de.mp3?hdnea=exp=1796123621~acl=/api/1/1/4/3/3/0/433ee8c50458cb5060cda8d2be43d6de.mp3*~data=user_id=0,application_id=42~hmac=8560b37acac68c51df8d84c3fe5338857a4e295ac329c48f7299c4cc8be5dcdc",
+      "date": "2026-12-01",
+      "heure": 10,
+      "album": "J'assume",
+      "annee": 2026,
+      "start_ts": 1796122431,
+      "end_ts": 1796122608
+    },
+    {
+      "titre": "Uber",
+      "artistes": null,
+      "cover_deezer": null,
+      "cover_uri": "https://media.skyrock.fm/covers/77/SKYC.3458461539972457577.7.0.jpg",
+      "preview_mp3": null,
+      "date": "2026-12-01",
+      "heure": 10,
+      "album": null,
+      "annee": null,
+      "start_ts": 1796122301,
+      "end_ts": 1796122422
+    },
+    {
+      "titre": "BAILAR CONTIGO",
+      "artistes": "The Black Eyed Peas",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/65a57d64e7a918a5c76a45ce4ab9a81b/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/42/SKYC.278115403627446642.10.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/b/1/2/0/b12c3e4abcdcc5501e739d0f780854c3.mp3?hdnea=exp=1796123623~acl=/api/1/1/b/1/2/0/b12c3e4abcdcc5501e739d0f780854c3.mp3*~data=user_id=0,application_id=42~hmac=6b97c1a6255ee4b8add58bc4939b24874c44c4bfa428f028998a6ca598af135d",
+      "date": "2026-12-01",
+      "heure": 10,
+      "album": "ELEVATION",
+      "annee": 2022,
+      "start_ts": 1796121659,
+      "end_ts": 1796121881
+    },
+    {
+      "titre": "Dedans",
+      "artistes": "L2B",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/29127c7c19241ef4cdbe1833bd4e47fe/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/43/SKYC.3302495184547110643.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/b/0/57bac0025114fd8ec54c4752e35252b8.mp3?hdnea=exp=1796123624~acl=/api/1/1/5/7/b/0/57bac0025114fd8ec54c4752e35252b8.mp3*~data=user_id=0,application_id=42~hmac=95bc13e59b4c65d55ce97038128bc6a8ad58f330dc4a162e7d4c16ef265c4978",
+      "date": "2026-12-01",
+      "heure": 10,
+      "album": "FAST LIFE",
+      "annee": 2026,
+      "start_ts": 1796121492,
+      "end_ts": 1796121660
+    },
+    {
+      "titre": "Ma préférée",
+      "artistes": null,
+      "cover_deezer": null,
+      "cover_uri": "https://media.skyrock.fm/covers/87/SKYC.4642737940438058287.3.0.jpg",
+      "preview_mp3": null,
+      "date": "2026-12-01",
+      "heure": 10,
+      "album": null,
+      "annee": null,
+      "start_ts": 1796121372,
+      "end_ts": 1796121486
+    },
     {
       "titre": "Pineapple",
       "artistes": "Leto",
@@ -1361,84 +1444,6 @@
       "annee": 2026,
       "start_ts": 1796068650,
       "end_ts": 1796068825
-    },
-    {
-      "titre": "Vive la monnaie",
-      "artistes": "Monova Beats",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/6367a05f0d14630283ac5fb977346fcc/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/10/SKYC.1701781932603445610.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/0/0/0a064dcd8979e2cc5836d59ef7933dfd.mp3?hdnea=exp=1796078221~acl=/api/1/1/0/a/0/0/0a064dcd8979e2cc5836d59ef7933dfd.mp3*~data=user_id=0,application_id=42~hmac=1630779a967fa8a719d4ea38093c7b7962633061c9e117f4ab804496335fc2b8",
-      "date": "2026-11-30",
-      "heure": 19,
-      "album": "Vive la monnaie",
-      "annee": 2026,
-      "start_ts": 1796066255,
-      "end_ts": 1796066406
-    },
-    {
-      "titre": "Olivia Valere",
-      "artistes": null,
-      "cover_deezer": null,
-      "cover_uri": "https://media.skyrock.fm/covers/57/SKYC.1097271872914507257.3.0.jpg",
-      "preview_mp3": null,
-      "date": "2026-11-30",
-      "heure": 18,
-      "album": null,
-      "annee": null,
-      "start_ts": 1796064806,
-      "end_ts": 1796064927
-    },
-    {
-      "titre": "La Nocturne",
-      "artistes": "Tiakola",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/20e710fb1b502101b9ec74833e66a310/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/22/SKYC.4567783254480385322.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/1/0/3812110da121f185f1ea9a12ef6bf0af.mp3?hdnea=exp=1796030450~acl=/api/1/1/3/8/1/0/3812110da121f185f1ea9a12ef6bf0af.mp3*~data=user_id=0,application_id=42~hmac=a63cbb2e23f03be5539eca2a6cd120d5e0b91be5f2278d291170016dda648f06",
-      "date": "2026-11-30",
-      "heure": 9,
-      "album": "WpointM",
-      "annee": 2026,
-      "start_ts": 1796029520,
-      "end_ts": 1796029736
-    },
-    {
-      "titre": "Sicario",
-      "artistes": "Timal",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/52ddc33db9967d6b66af15bdba0f92a5/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/29/SKYC.7982467215912131829.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/f/0/55f5e7d733a0b09a061f74f052528080.mp3?hdnea=exp=1796030451~acl=/api/1/1/5/5/f/0/55f5e7d733a0b09a061f74f052528080.mp3*~data=user_id=0,application_id=42~hmac=fe08fa479f4fe2e6ccff5067511ab152c21f67a69b22898693c23da3dee910de",
-      "date": "2026-11-30",
-      "heure": 9,
-      "album": "Sicario",
-      "annee": 2026,
-      "start_ts": 1796029367,
-      "end_ts": 1796029511
-    },
-    {
-      "titre": "J'assume",
-      "artistes": "RnBoi",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/9241e11f46444199f6627d1e9675df7c/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/96/SKYC.4811232736746775296.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/4/3/3/0/433ee8c50458cb5060cda8d2be43d6de.mp3?hdnea=exp=1796030453~acl=/api/1/1/4/3/3/0/433ee8c50458cb5060cda8d2be43d6de.mp3*~data=user_id=0,application_id=42~hmac=9542432e5e2178a8142744a7f7aec3e9f35e4cc26cca4b652cbae78204da3809",
-      "date": "2026-11-30",
-      "heure": 8,
-      "album": "J'assume",
-      "annee": 2026,
-      "start_ts": 1796029190,
-      "end_ts": 1796029367
-    },
-    {
-      "titre": "Loser",
-      "artistes": "Tame Impala",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/23b006b2e956536d97612847bbd7a3b7/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/46/SKYC.4107718472277867946.419.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/3/0/e531a8ca8fc64fd95ca48eb1997e9cd5.mp3?hdnea=exp=1796030454~acl=/api/1/1/e/5/3/0/e531a8ca8fc64fd95ca48eb1997e9cd5.mp3*~data=user_id=0,application_id=42~hmac=9ac21a88d11e33e0a8fcd4e2f68357143210fd07b63de97c488f95a0f863d33b",
-      "date": "2026-11-30",
-      "heure": 8,
-      "album": "Deadbeat",
-      "annee": 2025,
-      "start_ts": 1796028932,
-      "end_ts": 1796029150
     }
   ]
 }
