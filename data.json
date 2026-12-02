@@ -1,21 +1,21 @@
 {
-  "genere_le": "2026-12-01T10:58:46.547700",
-  "genere_ts": 1796122726,
+  "genere_le": "2026-12-02T08:26:41.923250",
+  "genere_ts": 1796200001,
   "volume": {
-    "nb_diffusions": 1543,
-    "nb_artistes": 274,
-    "nb_titres": 319,
+    "nb_diffusions": 1548,
+    "nb_artistes": 275,
+    "nb_titres": 320,
     "premiere_date": "2026-09-28",
-    "derniere_date": "2026-12-01",
-    "heures_antenne": 75.71,
+    "derniere_date": "2026-12-02",
+    "heures_antenne": 75.96,
     "duree_moy_s": 176.7
   },
   "top_artistes": [
     {
       "artistes": "Tiakola",
-      "nb_diffusions": 91,
+      "nb_diffusions": 92,
       "titres_differents": 3,
-      "minutes_antenne": 257.7
+      "minutes_antenne": 260.6
     },
     {
       "artistes": "Vacra",
@@ -60,16 +60,16 @@
       "minutes_antenne": 112.6
     },
     {
+      "artistes": "Rusky",
+      "nb_diffusions": 43,
+      "titres_differents": 1,
+      "minutes_antenne": 108.9
+    },
+    {
       "artistes": "Slimane",
       "nb_diffusions": 35,
       "titres_differents": 1,
       "minutes_antenne": 108.5
-    },
-    {
-      "artistes": "Rusky",
-      "nb_diffusions": 42,
-      "titres_differents": 1,
-      "minutes_antenne": 106.4
     },
     {
       "artistes": "RnBoi",
@@ -158,16 +158,16 @@
       "minutes_antenne": 136.5
     },
     {
+      "artistes": "Rusky",
+      "titre": "SEXY NANA (Radio Edit)",
+      "nb_diffusions": 43,
+      "minutes_antenne": 108.9
+    },
+    {
       "artistes": "KAROL G",
       "titre": "BbY WOW",
       "nb_diffusions": 42,
       "minutes_antenne": 156.1
-    },
-    {
-      "artistes": "Rusky",
-      "titre": "SEXY NANA (Radio Edit)",
-      "nb_diffusions": 42,
-      "minutes_antenne": 106.4
     },
     {
       "artistes": "GIMS",
@@ -281,15 +281,15 @@
     },
     {
       "heure": 6,
-      "nb_diffusions": 57
+      "nb_diffusions": 58
     },
     {
       "heure": 7,
-      "nb_diffusions": 45
+      "nb_diffusions": 49
     },
     {
       "heure": 8,
-      "nb_diffusions": 62
+      "nb_diffusions": 63
     },
     {
       "heure": 9,
@@ -677,6 +677,11 @@
       "date": "2026-12-01",
       "nb_diffusions": 6,
       "titres_differents": 6
+    },
+    {
+      "date": "2026-12-02",
+      "nb_diffusions": 6,
+      "titres_differents": 6
     }
   ],
   "semaine": [
@@ -694,7 +699,7 @@
     },
     {
       "jour": "Mercredi",
-      "nb_diffusions": 230
+      "nb_diffusions": 236
     },
     {
       "jour": "Jeudi",
@@ -712,9 +717,9 @@
   "recurrents": [
     {
       "artistes": "Tiakola",
-      "nb_jours": 50,
-      "nb_diffusions": 91,
-      "minutes": 257.7
+      "nb_jours": 51,
+      "nb_diffusions": 92,
+      "minutes": 260.6
     },
     {
       "artistes": "Vacra",
@@ -741,6 +746,12 @@
       "minutes": 171.3
     },
     {
+      "artistes": "Rusky",
+      "nb_jours": 31,
+      "nb_diffusions": 43,
+      "minutes": 108.9
+    },
+    {
       "artistes": "Mauvais djo",
       "nb_jours": 31,
       "nb_diffusions": 42,
@@ -751,12 +762,6 @@
       "nb_jours": 30,
       "nb_diffusions": 45,
       "minutes": 134.9
-    },
-    {
-      "artistes": "Rusky",
-      "nb_jours": 30,
-      "nb_diffusions": 42,
-      "minutes": 106.4
     },
     {
       "artistes": "RnBoi",
@@ -865,8 +870,8 @@
     {
       "artistes": "Rusky",
       "titre": "SEXY NANA (Radio Edit)",
-      "nb_jours": 30,
-      "nb_diffusions": 42
+      "nb_jours": 31,
+      "nb_diffusions": 43
     },
     {
       "artistes": "RnBoi",
@@ -982,7 +987,7 @@
     {
       "artistes": "Tiakola",
       "nb_titres_differents": 3,
-      "nb_diffusions": 91
+      "nb_diffusions": 92
     },
     {
       "artistes": "KAROL G",
@@ -1070,15 +1075,15 @@
   "annees": [
     {
       "annee": 2026,
-      "nb_diffusions": 916
+      "nb_diffusions": 919
     },
     {
       "annee": 2025,
-      "nb_diffusions": 152
+      "nb_diffusions": 153
     },
     {
       "annee": 2024,
-      "nb_diffusions": 101
+      "nb_diffusions": 102
     },
     {
       "annee": 2023,
@@ -1192,11 +1197,11 @@
   "explicit": [
     {
       "type_contenu": "Clean",
-      "nb": 787
+      "nb": 790
     },
     {
       "type_contenu": "Explicit",
-      "nb": 754
+      "nb": 756
     }
   ],
   "albums": [
@@ -1223,7 +1228,7 @@
     {
       "album": "SEXY NANA (Radio Edit)",
       "artistes": "Rusky",
-      "nb_diffusions": 42
+      "nb_diffusions": 43
     },
     {
       "album": "NO ME ARREPIENTO DE SENTIR TANTO",
@@ -1246,6 +1251,11 @@
       "nb_diffusions": 35
     },
     {
+      "album": "WpointM",
+      "artistes": "Tiakola",
+      "nb_diffusions": 31
+    },
+    {
       "album": "Loser",
       "artistes": "Apache 207",
       "nb_diffusions": 31
@@ -1254,11 +1264,6 @@
       "album": "Allo Doudou",
       "artistes": "Niska",
       "nb_diffusions": 31
-    },
-    {
-      "album": "WpointM",
-      "artistes": "Tiakola",
-      "nb_diffusions": 30
     },
     {
       "album": "Nouméa",
@@ -1302,19 +1307,97 @@
     }
   ],
   "dernier_morceau": {
-    "titre": "Flower In A Hurricane [From GTAVI: Original Score]",
-    "artistes": null,
-    "cover_deezer": null,
-    "cover_uri": "https://media.skyrock.fm/covers/51/SKYC.8734521391952668751.3.0.jpg",
-    "preview_mp3": null,
-    "date": "2026-12-01",
-    "heure": 10,
-    "album": null,
-    "annee": null,
-    "start_ts": 1796122611,
-    "end_ts": 1796122786
+    "titre": "Maladie",
+    "artistes": "Ze'o",
+    "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/9e898e1e197459fac99bbb7dbc4a4fcf/250x250-000000-80-0-0.jpg",
+    "cover_uri": "https://media.skyrock.fm/covers/77/SKYC.7971299723176749977.3.0.jpg",
+    "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/c/0/02cb053c6248eb68c60545a44c02a270.mp3?hdnea=exp=1796200896~acl=/api/1/1/0/2/c/0/02cb053c6248eb68c60545a44c02a270.mp3*~data=user_id=0,application_id=42~hmac=fff2f85ed14a35b1a2884995275a9a02ccbd8e0c0c66faa595d6fd555e2b80a6",
+    "date": "2026-12-02",
+    "heure": 8,
+    "album": "Parasite",
+    "annee": 2026,
+    "start_ts": 1796199183,
+    "end_ts": 1796199364
   },
   "derniers_morceaux": [
+    {
+      "titre": "Maladie",
+      "artistes": "Ze'o",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/9e898e1e197459fac99bbb7dbc4a4fcf/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/77/SKYC.7971299723176749977.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/c/0/02cb053c6248eb68c60545a44c02a270.mp3?hdnea=exp=1796200896~acl=/api/1/1/0/2/c/0/02cb053c6248eb68c60545a44c02a270.mp3*~data=user_id=0,application_id=42~hmac=fff2f85ed14a35b1a2884995275a9a02ccbd8e0c0c66faa595d6fd555e2b80a6",
+      "date": "2026-12-02",
+      "heure": 8,
+      "album": "Parasite",
+      "annee": 2026,
+      "start_ts": 1796199183,
+      "end_ts": 1796199364
+    },
+    {
+      "titre": "Training Season",
+      "artistes": "Dua Lipa",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/d2d717350a1f2fcc7ef9fb01eb84163f/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/53/SKYC.4549461168348588753.818.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/c/5/e/0/c5ec7e82b1818a888cb3061ebb31db1b.mp3?hdnea=exp=1796200897~acl=/api/1/1/c/5/e/0/c5ec7e82b1818a888cb3061ebb31db1b.mp3*~data=user_id=0,application_id=42~hmac=9c02490d42d647bf63ea421920e3b0f127e089544b2e88a82c901b68267626cd",
+      "date": "2026-12-02",
+      "heure": 7,
+      "album": "Training Season",
+      "annee": 2024,
+      "start_ts": 1796198062,
+      "end_ts": 1796198269
+    },
+    {
+      "titre": "Jet Lag",
+      "artistes": "Tiakola",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/20e710fb1b502101b9ec74833e66a310/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/37/SKYC.8486215703553217237.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/a/0/42a854aba9e3cadf507fa40d897f7243.mp3?hdnea=exp=1796200898~acl=/api/1/1/4/2/a/0/42a854aba9e3cadf507fa40d897f7243.mp3*~data=user_id=0,application_id=42~hmac=9df5f74ab699747e3f8349ea0661b0c911d37d29f697da80bd039b9295fbb430",
+      "date": "2026-12-02",
+      "heure": 7,
+      "album": "WpointM",
+      "annee": 2026,
+      "start_ts": 1796197409,
+      "end_ts": 1796197584
+    },
+    {
+      "titre": "SEXY NANA (Radio Edit)",
+      "artistes": "Rusky",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/ec99c020974e3940ca957ed89a381158/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/42/SKYC.194667556941226942.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/5/0/915387ad378ebd448cc0cddfacf27c86.mp3?hdnea=exp=1796200899~acl=/api/1/1/9/1/5/0/915387ad378ebd448cc0cddfacf27c86.mp3*~data=user_id=0,application_id=42~hmac=0206f75a6e78ddd71daef8efeacce7c5074edc7fd61a7263bc1a114bdea3af0e",
+      "date": "2026-12-02",
+      "heure": 7,
+      "album": "SEXY NANA (Radio Edit)",
+      "annee": 2026,
+      "start_ts": 1796196149,
+      "end_ts": 1796196301
+    },
+    {
+      "titre": "Billie Jean",
+      "artistes": "Sunset Chasers",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/cf3b0394a9f3fd962f99c22602c493f8/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/51/SKYC.4891653077722099351.8.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/3/0/8f3892be022f48ffd61c8f5789d9147c.mp3?hdnea=exp=1796200900~acl=/api/1/1/8/f/3/0/8f3892be022f48ffd61c8f5789d9147c.mp3*~data=user_id=0,application_id=42~hmac=a6f1aac1ad0cdbad7fb4a181b71181e0a34eade8c872a4fcb5f6000e0824e3cb",
+      "date": "2026-12-02",
+      "heure": 7,
+      "album": "Billie Jean",
+      "annee": 2025,
+      "start_ts": 1796195611,
+      "end_ts": 1796195798
+    },
+    {
+      "titre": "Bodycount",
+      "artistes": null,
+      "cover_deezer": null,
+      "cover_uri": "https://media.skyrock.fm/covers/43/SKYC.3332674691255591243.3.0.jpg",
+      "preview_mp3": null,
+      "date": "2026-12-02",
+      "heure": 6,
+      "album": null,
+      "annee": null,
+      "start_ts": 1796194795,
+      "end_ts": 1796194976
+    },
     {
       "titre": "Flower In A Hurricane [From GTAVI: Original Score]",
       "artistes": null,
@@ -1366,84 +1449,6 @@
       "annee": 2022,
       "start_ts": 1796121659,
       "end_ts": 1796121881
-    },
-    {
-      "titre": "Dedans",
-      "artistes": "L2B",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/29127c7c19241ef4cdbe1833bd4e47fe/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/43/SKYC.3302495184547110643.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/b/0/57bac0025114fd8ec54c4752e35252b8.mp3?hdnea=exp=1796123624~acl=/api/1/1/5/7/b/0/57bac0025114fd8ec54c4752e35252b8.mp3*~data=user_id=0,application_id=42~hmac=95bc13e59b4c65d55ce97038128bc6a8ad58f330dc4a162e7d4c16ef265c4978",
-      "date": "2026-12-01",
-      "heure": 10,
-      "album": "FAST LIFE",
-      "annee": 2026,
-      "start_ts": 1796121492,
-      "end_ts": 1796121660
-    },
-    {
-      "titre": "Ma préférée",
-      "artistes": null,
-      "cover_deezer": null,
-      "cover_uri": "https://media.skyrock.fm/covers/87/SKYC.4642737940438058287.3.0.jpg",
-      "preview_mp3": null,
-      "date": "2026-12-01",
-      "heure": 10,
-      "album": null,
-      "annee": null,
-      "start_ts": 1796121372,
-      "end_ts": 1796121486
-    },
-    {
-      "titre": "Pineapple",
-      "artistes": "Leto",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/49628c81881f67a76bab8b8f22133b31/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/53/SKYC.3457561682975328453.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/f/f/d/0/ffdeda604a5f3ee6e15fca04a8daf263.mp3?hdnea=exp=1796078217~acl=/api/1/1/f/f/d/0/ffdeda604a5f3ee6e15fca04a8daf263.mp3*~data=user_id=0,application_id=42~hmac=7d4364762a18abf4f95e9ee46497cf8b28b4200a6dc5688a50623e494a7d2171",
-      "date": "2026-11-30",
-      "heure": 21,
-      "album": "Pineapple",
-      "annee": 2026,
-      "start_ts": 1796075838,
-      "end_ts": 1796075995
-    },
-    {
-      "titre": "Fille à Papa",
-      "artistes": null,
-      "cover_deezer": null,
-      "cover_uri": "https://media.skyrock.fm/covers/70/SKYC.7319706733645831170.3.0.jpg",
-      "preview_mp3": null,
-      "date": "2026-11-30",
-      "heure": 21,
-      "album": null,
-      "annee": null,
-      "start_ts": 1796073538,
-      "end_ts": 1796073659
-    },
-    {
-      "titre": "Bodycount",
-      "artistes": "Le Crime",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/fa93568232a634fba9e698b3f3e5eab8/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/43/SKYC.3332674691255591243.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/a/0/48a9ad5c6317901ff920b559968668db.mp3?hdnea=exp=1796078219~acl=/api/1/1/4/8/a/0/48a9ad5c6317901ff920b559968668db.mp3*~data=user_id=0,application_id=42~hmac=b7c938617fd17ac5e0e3ac8aee2db370447b4c811a6904b9da111a7d58aba636",
-      "date": "2026-11-30",
-      "heure": 20,
-      "album": "Casus Belli",
-      "annee": 2026,
-      "start_ts": 1796071142,
-      "end_ts": 1796071292
-    },
-    {
-      "titre": "Jet Lag",
-      "artistes": "Tiakola",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/20e710fb1b502101b9ec74833e66a310/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/37/SKYC.8486215703553217237.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/a/0/42a854aba9e3cadf507fa40d897f7243.mp3?hdnea=exp=1796078220~acl=/api/1/1/4/2/a/0/42a854aba9e3cadf507fa40d897f7243.mp3*~data=user_id=0,application_id=42~hmac=35b19e9df1ba74dbaa6f12436d5d9679c9aacf26085fefdf6089d88ec841e21c",
-      "date": "2026-11-30",
-      "heure": 19,
-      "album": "WpointM",
-      "annee": 2026,
-      "start_ts": 1796068650,
-      "end_ts": 1796068825
     }
   ]
 }
