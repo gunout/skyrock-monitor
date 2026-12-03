@@ -1,6 +1,6 @@
 ﻿artistes,titre,nb_diffusions,minutes_antenne
 Vacra,Fille à Papa,68,188.1
-Leto,Pineapple,61,159.7
+Leto,Pineapple,62,162.3
 Tiakola,Mélo Décalé,61,153.8
 Timal,Sicario,57,136.5
 Rusky,SEXY NANA (Radio Edit),43,108.9
@@ -8,14 +8,14 @@ KAROL G,BbY WOW,42,156.1
 GIMS,VIVE LA MONNAIE,41,122.3
 RnBoi,J'assume,36,106.3
 Slimane,Maladie,35,108.5
+Niska,Allo Doudou,32,89.1
 Apache 207,Loser,31,112.6
-Niska,Allo Doudou,31,86.3
 Jok'air,Nouméa,30,112.0
 DJ Jordan MasterBoy,La petasse,30,73.0
 PLK,Pocahontas,29,78.3
 Lil Gianni,"Séminaire (feat. Soushimada, Shivas & Machi)",27,67.5
+Tiakola,La Nocturne,25,90.0
 Bouss,Cote à la hausse,25,70.0
-Tiakola,La Nocturne,24,86.4
 L2B,CYBERTESLA,24,69.6
 Le Crime,Bodycount,23,57.5
 Gambi,RENÉ CAOVILLA,22,48.1
@@ -38,9 +38,9 @@ Gambi,COACHELLA,11,22.2
 Tate McRae,Housewife,10,34.2
 Teddy Swims,Mr. Know It All,9,29.1
 Josas,Deliciosa,9,24.3
+Mauvais djo,4,9,20.7
 Ariana Grande,hate that i made you love me (ari lyric draft from bed),8,25.6
 SCH,Professionnels,8,20.1
-Mauvais djo,4,8,18.4
 Bello&Dallas,Belvedere,8,16.1
 paopao,cuenta,7,21.0
 Tiakola,Jet Lag,7,20.4
@@ -69,6 +69,7 @@ USHER,DJ Got Us Fallin' In Love (feat. Pitbull),3,10.9
 fwd/slash,Say It Right,3,10.6
 Sunset Chasers,Billie Jean,3,9.3
 Stromae,L’enfer,3,9.2
+SDM,ÇA CHAUFFE,3,9.2
 Yovo,BELVEDERE,3,9.1
 RDR,Bracelet,3,9.1
 MK,Sexy Nana,3,9.1
@@ -109,7 +110,6 @@ DJ Snake,Let Me Love You,2,6.7
 The Weeknd,Dancing In The Flames (Acapella),2,6.5
 SARA’H,Reine,2,6.5
 KIDZ BOP Kids,hate that i made you love me,2,6.4
-SDM,ÇA CHAUFFE,2,6.1
 SDM,BANTU MENTALITÉ,2,6.1
 Gentlemen côté,ca chauffe,2,6.1
 blink-182,Los Angeles,2,6.0
@@ -343,6 +343,7 @@ Gunna,fukumean,1,2.0
 Gambi,PETETE,1,2.0
 Brooke Alexx,Housewife,1,2.0
 La Fouine,Etat des lieux (Part 1),1,1.9
+Jul,Ma Préféree,1,1.9
 Guy2bezbar,Wagyu du Jap',1,1.9
 Denden,Ils se demandent,1,1.6
 Central Cee,Doja,1,1.6
