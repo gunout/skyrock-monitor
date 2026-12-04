@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-03T10:26:36.306687",
-  "genere_ts": 1796293596,
+  "genere_le": "2026-12-04T07:11:52.895448",
+  "genere_ts": 1796368312,
   "volume": {
-    "nb_diffusions": 1554,
-    "nb_artistes": 275,
-    "nb_titres": 321,
+    "nb_diffusions": 1558,
+    "nb_artistes": 276,
+    "nb_titres": 322,
     "premiere_date": "2026-09-28",
-    "derniere_date": "2026-12-03",
-    "heures_antenne": 76.24,
+    "derniere_date": "2026-12-04",
+    "heures_antenne": 76.41,
     "duree_moy_s": 176.6
   },
   "top_artistes": [
@@ -31,9 +31,9 @@
     },
     {
       "artistes": "Leto",
-      "nb_diffusions": 62,
+      "nb_diffusions": 63,
       "titres_differents": 1,
-      "minutes_antenne": 162.3
+      "minutes_antenne": 164.9
     },
     {
       "artistes": "Timal",
@@ -79,9 +79,9 @@
     },
     {
       "artistes": "Mauvais djo",
-      "nb_diffusions": 43,
+      "nb_diffusions": 44,
       "titres_differents": 6,
-      "minutes_antenne": 94.5
+      "minutes_antenne": 97.6
     },
     {
       "artistes": "Niska",
@@ -142,8 +142,8 @@
     {
       "artistes": "Leto",
       "titre": "Pineapple",
-      "nb_diffusions": 62,
-      "minutes_antenne": 162.3
+      "nb_diffusions": 63,
+      "minutes_antenne": 164.9
     },
     {
       "artistes": "Tiakola",
@@ -244,8 +244,8 @@
     {
       "artistes": "Le Crime",
       "titre": "Bodycount",
-      "nb_diffusions": 23,
-      "minutes_antenne": 57.5
+      "nb_diffusions": 24,
+      "minutes_antenne": 60.0
     },
     {
       "artistes": "Gambi",
@@ -277,15 +277,15 @@
     },
     {
       "heure": 5,
-      "nb_diffusions": 59
+      "nb_diffusions": 60
     },
     {
       "heure": 6,
-      "nb_diffusions": 58
+      "nb_diffusions": 62
     },
     {
       "heure": 7,
-      "nb_diffusions": 49
+      "nb_diffusions": 50
     },
     {
       "heure": 8,
@@ -687,6 +687,11 @@
       "date": "2026-12-03",
       "nb_diffusions": 6,
       "titres_differents": 6
+    },
+    {
+      "date": "2026-12-04",
+      "nb_diffusions": 6,
+      "titres_differents": 6
     }
   ],
   "semaine": [
@@ -712,7 +717,7 @@
     },
     {
       "jour": "Vendredi",
-      "nb_diffusions": 245
+      "nb_diffusions": 251
     },
     {
       "jour": "Samedi",
@@ -734,9 +739,9 @@
     },
     {
       "artistes": "Leto",
-      "nb_jours": 44,
-      "nb_diffusions": 62,
-      "minutes": 162.3
+      "nb_jours": 45,
+      "nb_diffusions": 63,
+      "minutes": 164.9
     },
     {
       "artistes": "Timal",
@@ -752,9 +757,9 @@
     },
     {
       "artistes": "Mauvais djo",
-      "nb_jours": 32,
-      "nb_diffusions": 43,
-      "minutes": 94.5
+      "nb_jours": 33,
+      "nb_diffusions": 44,
+      "minutes": 97.6
     },
     {
       "artistes": "Rusky",
@@ -851,8 +856,8 @@
     {
       "artistes": "Leto",
       "titre": "Pineapple",
-      "nb_jours": 44,
-      "nb_diffusions": 62
+      "nb_jours": 45,
+      "nb_diffusions": 63
     },
     {
       "artistes": "Tiakola",
@@ -951,16 +956,16 @@
       "nb_diffusions": 22
     },
     {
+      "artistes": "Le Crime",
+      "titre": "Bodycount",
+      "nb_jours": 18,
+      "nb_diffusions": 24
+    },
+    {
       "artistes": "Christophe Maé",
       "titre": "On s'attache",
       "nb_jours": 18,
       "nb_diffusions": 21
-    },
-    {
-      "artistes": "disiz",
-      "titre": "melodrama",
-      "nb_jours": 18,
-      "nb_diffusions": 20
     }
   ],
   "diversifies": [
@@ -972,7 +977,7 @@
     {
       "artistes": "Mauvais djo",
       "nb_titres_differents": 6,
-      "nb_diffusions": 43
+      "nb_diffusions": 44
     },
     {
       "artistes": "The Weeknd",
@@ -1080,7 +1085,7 @@
   "annees": [
     {
       "annee": 2026,
-      "nb_diffusions": 925
+      "nb_diffusions": 928
     },
     {
       "annee": 2025,
@@ -1088,7 +1093,7 @@
     },
     {
       "annee": 2024,
-      "nb_diffusions": 102
+      "nb_diffusions": 103
     },
     {
       "annee": 2023,
@@ -1202,11 +1207,11 @@
   "explicit": [
     {
       "type_contenu": "Clean",
-      "nb": 792
+      "nb": 793
     },
     {
       "type_contenu": "Explicit",
-      "nb": 760
+      "nb": 763
     }
   ],
   "albums": [
@@ -1218,7 +1223,7 @@
     {
       "album": "Pineapple",
       "artistes": "Leto",
-      "nb_diffusions": 66
+      "nb_diffusions": 67
     },
     {
       "album": "Mélo Décalé",
@@ -1301,30 +1306,108 @@
       "nb_diffusions": 24
     },
     {
-      "album": "CYBERTESLA",
-      "artistes": "L2B",
+      "album": "Casus Belli",
+      "artistes": "Le Crime",
       "nb_diffusions": 24
     },
     {
-      "album": "Sexy Nana",
-      "artistes": "Aya Nakamura",
-      "nb_diffusions": 23
+      "album": "CYBERTESLA",
+      "artistes": "L2B",
+      "nb_diffusions": 24
     }
   ],
   "dernier_morceau": {
-    "titre": "ÇA CHAUFFE",
-    "artistes": "SDM",
-    "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/6fbcac43aeb93c95ae60aa652145caeb/250x250-000000-80-0-0.jpg",
-    "cover_uri": "https://media.skyrock.fm/covers/45/SKYC.6190894445093729345.3.0.jpg",
-    "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/f/0/b7f7fb003d9924d194d5d26be0642f2f.mp3?hdnea=exp=1796294489~acl=/api/1/1/b/7/f/0/b7f7fb003d9924d194d5d26be0642f2f.mp3*~data=user_id=0,application_id=42~hmac=262c9fea40ec553c5f1e10e2f1f331de8cebed9e1009dee0a79b17ccb3b02eee",
-    "date": "2026-12-03",
-    "heure": 10,
-    "album": "IN INFINITUM",
-    "annee": 2026,
-    "start_ts": 1796293569,
-    "end_ts": 1796293752
+    "titre": "Mélo Décalé",
+    "artistes": null,
+    "cover_deezer": null,
+    "cover_uri": "https://media.skyrock.fm/covers/41/SKYC.6643135837901240041.7.0.jpg",
+    "preview_mp3": null,
+    "date": "2026-12-04",
+    "heure": 7,
+    "album": null,
+    "annee": null,
+    "start_ts": 1796367651,
+    "end_ts": 1796367832
   },
   "derniers_morceaux": [
+    {
+      "titre": "Mélo Décalé",
+      "artistes": null,
+      "cover_deezer": null,
+      "cover_uri": "https://media.skyrock.fm/covers/41/SKYC.6643135837901240041.7.0.jpg",
+      "preview_mp3": null,
+      "date": "2026-12-04",
+      "heure": 7,
+      "album": null,
+      "annee": null,
+      "start_ts": 1796367651,
+      "end_ts": 1796367832
+    },
+    {
+      "titre": "Industry Baby (Techno Mix)",
+      "artistes": "Onur Atli",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/b780d1593651f201ef9ab6a8d59b2051/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/81/SKYC.1010499068793579581.34.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/0/0/570465f4daf1c575bacdee41c5ac0682.mp3?hdnea=exp=1796369208~acl=/api/1/1/5/7/0/0/570465f4daf1c575bacdee41c5ac0682.mp3*~data=user_id=0,application_id=42~hmac=87bd95789e382de1ceac05304c169b525821b48f3ea215f50b9d314966630051",
+      "date": "2026-12-04",
+      "heure": 6,
+      "album": "Industry Baby (Techno Mix)",
+      "annee": 2024,
+      "start_ts": 1796366915,
+      "end_ts": 1796367066
+    },
+    {
+      "titre": "Pineapple",
+      "artistes": "Leto",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/49628c81881f67a76bab8b8f22133b31/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/53/SKYC.3457561682975328453.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/f/f/d/0/ffdeda604a5f3ee6e15fca04a8daf263.mp3?hdnea=exp=1796369209~acl=/api/1/1/f/f/d/0/ffdeda604a5f3ee6e15fca04a8daf263.mp3*~data=user_id=0,application_id=42~hmac=67ae812523a50b6f7bdd6493ac94eec37dd30c6f27e72830c639ef7c2696576f",
+      "date": "2026-12-04",
+      "heure": 6,
+      "album": "Pineapple",
+      "annee": 2026,
+      "start_ts": 1796366548,
+      "end_ts": 1796366705
+    },
+    {
+      "titre": "Bodycount",
+      "artistes": "Le Crime",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/fa93568232a634fba9e698b3f3e5eab8/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/43/SKYC.3332674691255591243.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/a/0/48a9ad5c6317901ff920b559968668db.mp3?hdnea=exp=1796369209~acl=/api/1/1/4/8/a/0/48a9ad5c6317901ff920b559968668db.mp3*~data=user_id=0,application_id=42~hmac=a56a36b018d236e05b124d1905dabff3267c4313d7932438b71ad83d94ca6b4c",
+      "date": "2026-12-04",
+      "heure": 6,
+      "album": "Casus Belli",
+      "annee": 2026,
+      "start_ts": 1796365385,
+      "end_ts": 1796365532
+    },
+    {
+      "titre": "Maladie",
+      "artistes": "Mauvais djo",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/d739900fb556aa2e72a8f01e12f8b3eb/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/77/SKYC.7971299723176749977.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/0/e/9/0/0e92fe589cbcca9bd888da8153ab158a.mp3?hdnea=exp=1796369210~acl=/api/1/1/0/e/9/0/0e92fe589cbcca9bd888da8153ab158a.mp3*~data=user_id=0,application_id=42~hmac=266db0b4b3a97ad68a63fba5e655955d60364fff4614c6d620407e0dc46919c1",
+      "date": "2026-12-04",
+      "heure": 6,
+      "album": "Maladie",
+      "annee": 2026,
+      "start_ts": 1796364876,
+      "end_ts": 1796365062
+    },
+    {
+      "titre": "Rockabye",
+      "artistes": null,
+      "cover_deezer": null,
+      "cover_uri": "https://media.skyrock.fm/covers/27/SKYC.8277433708403328727.12.0.jpg",
+      "preview_mp3": null,
+      "date": "2026-12-04",
+      "heure": 5,
+      "album": null,
+      "annee": null,
+      "start_ts": 1796363509,
+      "end_ts": 1796363699
+    },
     {
       "titre": "ÇA CHAUFFE",
       "artistes": "SDM",
@@ -1376,84 +1459,6 @@
       "annee": 2026,
       "start_ts": 1796292731,
       "end_ts": 1796292898
-    },
-    {
-      "titre": "Pineapple",
-      "artistes": "Leto",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/49628c81881f67a76bab8b8f22133b31/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/53/SKYC.3457561682975328453.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/f/f/d/0/ffdeda604a5f3ee6e15fca04a8daf263.mp3?hdnea=exp=1796294493~acl=/api/1/1/f/f/d/0/ffdeda604a5f3ee6e15fca04a8daf263.mp3*~data=user_id=0,application_id=42~hmac=9d408b75933e89b32a8fc8f5ae19e564d5aea2ec58cfe0b5979ea6f697b46477",
-      "date": "2026-12-03",
-      "heure": 10,
-      "album": "Pineapple",
-      "annee": 2026,
-      "start_ts": 1796292571,
-      "end_ts": 1796292728
-    },
-    {
-      "titre": "La Nocturne",
-      "artistes": "Tiakola",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/20e710fb1b502101b9ec74833e66a310/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/22/SKYC.4567783254480385322.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/1/0/3812110da121f185f1ea9a12ef6bf0af.mp3?hdnea=exp=1796294495~acl=/api/1/1/3/8/1/0/3812110da121f185f1ea9a12ef6bf0af.mp3*~data=user_id=0,application_id=42~hmac=17113676328234d6ef57b8efac337a2db40544e545f0d80b9d5b1237f0aa3a5d",
-      "date": "2026-12-03",
-      "heure": 10,
-      "album": "WpointM",
-      "annee": 2026,
-      "start_ts": 1796292356,
-      "end_ts": 1796292572
-    },
-    {
-      "titre": "Maladie",
-      "artistes": "Ze'o",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/9e898e1e197459fac99bbb7dbc4a4fcf/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/77/SKYC.7971299723176749977.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/c/0/02cb053c6248eb68c60545a44c02a270.mp3?hdnea=exp=1796200896~acl=/api/1/1/0/2/c/0/02cb053c6248eb68c60545a44c02a270.mp3*~data=user_id=0,application_id=42~hmac=fff2f85ed14a35b1a2884995275a9a02ccbd8e0c0c66faa595d6fd555e2b80a6",
-      "date": "2026-12-02",
-      "heure": 8,
-      "album": "Parasite",
-      "annee": 2026,
-      "start_ts": 1796199183,
-      "end_ts": 1796199364
-    },
-    {
-      "titre": "Training Season",
-      "artistes": "Dua Lipa",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/d2d717350a1f2fcc7ef9fb01eb84163f/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/53/SKYC.4549461168348588753.818.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/c/5/e/0/c5ec7e82b1818a888cb3061ebb31db1b.mp3?hdnea=exp=1796200897~acl=/api/1/1/c/5/e/0/c5ec7e82b1818a888cb3061ebb31db1b.mp3*~data=user_id=0,application_id=42~hmac=9c02490d42d647bf63ea421920e3b0f127e089544b2e88a82c901b68267626cd",
-      "date": "2026-12-02",
-      "heure": 7,
-      "album": "Training Season",
-      "annee": 2024,
-      "start_ts": 1796198062,
-      "end_ts": 1796198269
-    },
-    {
-      "titre": "Jet Lag",
-      "artistes": "Tiakola",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/20e710fb1b502101b9ec74833e66a310/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/37/SKYC.8486215703553217237.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/a/0/42a854aba9e3cadf507fa40d897f7243.mp3?hdnea=exp=1796200898~acl=/api/1/1/4/2/a/0/42a854aba9e3cadf507fa40d897f7243.mp3*~data=user_id=0,application_id=42~hmac=9df5f74ab699747e3f8349ea0661b0c911d37d29f697da80bd039b9295fbb430",
-      "date": "2026-12-02",
-      "heure": 7,
-      "album": "WpointM",
-      "annee": 2026,
-      "start_ts": 1796197409,
-      "end_ts": 1796197584
-    },
-    {
-      "titre": "SEXY NANA (Radio Edit)",
-      "artistes": "Rusky",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/ec99c020974e3940ca957ed89a381158/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/42/SKYC.194667556941226942.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/5/0/915387ad378ebd448cc0cddfacf27c86.mp3?hdnea=exp=1796200899~acl=/api/1/1/9/1/5/0/915387ad378ebd448cc0cddfacf27c86.mp3*~data=user_id=0,application_id=42~hmac=0206f75a6e78ddd71daef8efeacce7c5074edc7fd61a7263bc1a114bdea3af0e",
-      "date": "2026-12-02",
-      "heure": 7,
-      "album": "SEXY NANA (Radio Edit)",
-      "annee": 2026,
-      "start_ts": 1796196149,
-      "end_ts": 1796196301
     }
   ]
 }
