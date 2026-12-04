@@ -1,14 +1,14 @@
 {
-  "genere_le": "2026-12-04T07:11:52.895448",
-  "genere_ts": 1796368312,
+  "genere_le": "2026-12-04T15:54:01.359813",
+  "genere_ts": 1796399641,
   "volume": {
-    "nb_diffusions": 1558,
-    "nb_artistes": 276,
-    "nb_titres": 322,
+    "nb_diffusions": 1563,
+    "nb_artistes": 277,
+    "nb_titres": 323,
     "premiere_date": "2026-09-28",
     "derniere_date": "2026-12-04",
-    "heures_antenne": 76.41,
-    "duree_moy_s": 176.6
+    "heures_antenne": 76.64,
+    "duree_moy_s": 176.5
   },
   "top_artistes": [
     {
@@ -37,9 +37,9 @@
     },
     {
       "artistes": "Timal",
-      "nb_diffusions": 57,
+      "nb_diffusions": 58,
       "titres_differents": 1,
-      "minutes_antenne": 136.5
+      "minutes_antenne": 138.9
     },
     {
       "artistes": "GIMS",
@@ -85,9 +85,9 @@
     },
     {
       "artistes": "Niska",
-      "nb_diffusions": 33,
+      "nb_diffusions": 34,
       "titres_differents": 2,
-      "minutes_antenne": 92.3
+      "minutes_antenne": 95.0
     },
     {
       "artistes": "Chris Cornell",
@@ -154,8 +154,8 @@
     {
       "artistes": "Timal",
       "titre": "Sicario",
-      "nb_diffusions": 57,
-      "minutes_antenne": 136.5
+      "nb_diffusions": 58,
+      "minutes_antenne": 138.9
     },
     {
       "artistes": "Rusky",
@@ -190,8 +190,8 @@
     {
       "artistes": "Niska",
       "titre": "Allo Doudou",
-      "nb_diffusions": 32,
-      "minutes_antenne": 89.1
+      "nb_diffusions": 33,
+      "minutes_antenne": 91.8
     },
     {
       "artistes": "Apache 207",
@@ -317,7 +317,7 @@
     },
     {
       "heure": 15,
-      "nb_diffusions": 75
+      "nb_diffusions": 81
     },
     {
       "heure": 16,
@@ -690,8 +690,8 @@
     },
     {
       "date": "2026-12-04",
-      "nb_diffusions": 6,
-      "titres_differents": 6
+      "nb_diffusions": 12,
+      "titres_differents": 12
     }
   ],
   "semaine": [
@@ -717,7 +717,7 @@
     },
     {
       "jour": "Vendredi",
-      "nb_diffusions": 251
+      "nb_diffusions": 257
     },
     {
       "jour": "Samedi",
@@ -745,9 +745,9 @@
     },
     {
       "artistes": "Timal",
-      "nb_jours": 38,
-      "nb_diffusions": 57,
-      "minutes": 136.5
+      "nb_jours": 39,
+      "nb_diffusions": 58,
+      "minutes": 138.9
     },
     {
       "artistes": "KAROL G",
@@ -781,9 +781,9 @@
     },
     {
       "artistes": "Niska",
-      "nb_jours": 26,
-      "nb_diffusions": 33,
-      "minutes": 92.3
+      "nb_jours": 27,
+      "nb_diffusions": 34,
+      "minutes": 95.0
     },
     {
       "artistes": "Slimane",
@@ -868,8 +868,8 @@
     {
       "artistes": "Timal",
       "titre": "Sicario",
-      "nb_jours": 38,
-      "nb_diffusions": 57
+      "nb_jours": 39,
+      "nb_diffusions": 58
     },
     {
       "artistes": "KAROL G",
@@ -898,8 +898,8 @@
     {
       "artistes": "Niska",
       "titre": "Allo Doudou",
-      "nb_jours": 26,
-      "nb_diffusions": 32
+      "nb_jours": 27,
+      "nb_diffusions": 33
     },
     {
       "artistes": "Slimane",
@@ -1050,12 +1050,12 @@
       "nb_diffusions": 3
     },
     {
-      "artistes": "Jok'air",
+      "artistes": "Niska",
       "nb_titres_differents": 2,
-      "nb_diffusions": 33
+      "nb_diffusions": 34
     },
     {
-      "artistes": "Niska",
+      "artistes": "Jok'air",
       "nb_titres_differents": 2,
       "nb_diffusions": 33
     },
@@ -1085,7 +1085,7 @@
   "annees": [
     {
       "annee": 2026,
-      "nb_diffusions": 928
+      "nb_diffusions": 932
     },
     {
       "annee": 2025,
@@ -1125,7 +1125,7 @@
     },
     {
       "annee": 2016,
-      "nb_diffusions": 31
+      "nb_diffusions": 32
     },
     {
       "annee": 2015,
@@ -1207,11 +1207,11 @@
   "explicit": [
     {
       "type_contenu": "Clean",
-      "nb": 793
+      "nb": 795
     },
     {
       "type_contenu": "Explicit",
-      "nb": 763
+      "nb": 766
     }
   ],
   "albums": [
@@ -1226,14 +1226,14 @@
       "nb_diffusions": 67
     },
     {
-      "album": "Mélo Décalé",
-      "artistes": "Tiakola",
+      "album": "Sicario",
+      "artistes": "Timal",
       "nb_diffusions": 61
     },
     {
-      "album": "Sicario",
-      "artistes": "Timal",
-      "nb_diffusions": 60
+      "album": "Mélo Décalé",
+      "artistes": "Tiakola",
+      "nb_diffusions": 61
     },
     {
       "album": "SEXY NANA (Radio Edit)",
@@ -1261,13 +1261,13 @@
       "nb_diffusions": 35
     },
     {
-      "album": "WpointM",
-      "artistes": "Tiakola",
-      "nb_diffusions": 32
-    },
-    {
       "album": "Allo Doudou",
       "artistes": "Niska",
+      "nb_diffusions": 33
+    },
+    {
+      "album": "WpointM",
+      "artistes": "Tiakola",
       "nb_diffusions": 32
     },
     {
@@ -1317,19 +1317,97 @@
     }
   ],
   "dernier_morceau": {
-    "titre": "Mélo Décalé",
+    "titre": "Cote à la hausse",
     "artistes": null,
     "cover_deezer": null,
-    "cover_uri": "https://media.skyrock.fm/covers/41/SKYC.6643135837901240041.7.0.jpg",
+    "cover_uri": "https://media.skyrock.fm/covers/44/SKYC.5109259984070212944.3.0.jpg",
     "preview_mp3": null,
     "date": "2026-12-04",
-    "heure": 7,
+    "heure": 15,
     "album": null,
     "annee": null,
-    "start_ts": 1796367651,
-    "end_ts": 1796367832
+    "start_ts": 1796399604,
+    "end_ts": 1796399725
   },
   "derniers_morceaux": [
+    {
+      "titre": "Cote à la hausse",
+      "artistes": null,
+      "cover_deezer": null,
+      "cover_uri": "https://media.skyrock.fm/covers/44/SKYC.5109259984070212944.3.0.jpg",
+      "preview_mp3": null,
+      "date": "2026-12-04",
+      "heure": 15,
+      "album": null,
+      "annee": null,
+      "start_ts": 1796399604,
+      "end_ts": 1796399725
+    },
+    {
+      "titre": "Allo Doudou",
+      "artistes": "Niska",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/fcc8837889bc5a79ef98d7b357a30b28/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/49/SKYC.8256059233559435449.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/1/0/3f10242997986c96578bca72d6f41bfb.mp3?hdnea=exp=1796400536~acl=/api/1/1/3/f/1/0/3f10242997986c96578bca72d6f41bfb.mp3*~data=user_id=0,application_id=42~hmac=7c1f7426b891e43acc0cc5a723813b9632175b63fdc90bfc930916059bdd9f0c",
+      "date": "2026-12-04",
+      "heure": 15,
+      "album": "Allo Doudou",
+      "annee": 2026,
+      "start_ts": 1796399079,
+      "end_ts": 1796399246
+    },
+    {
+      "titre": "Cuenta (feat. Meryl & Shay)",
+      "artistes": "Ronisia",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/c4417a5dda608ec67e1489f51f08071e/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/50/SKYC.8214404010250591650.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/8/0/64867d87bb0b5554df920efbd8c11f15.mp3?hdnea=exp=1796400537~acl=/api/1/1/6/4/8/0/64867d87bb0b5554df920efbd8c11f15.mp3*~data=user_id=0,application_id=42~hmac=bc86e0a9e293232cb1a57b9f9bbec22c373610fb7aa4c1ce5814f4fb2556e9bc",
+      "date": "2026-12-04",
+      "heure": 15,
+      "album": "Cuenta (feat. Meryl & Shay)",
+      "annee": 2026,
+      "start_ts": 1796398903,
+      "end_ts": 1796399083
+    },
+    {
+      "titre": "Afro Trap Pt. 7 (La puissance)",
+      "artistes": "MHD",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/8146ee6deaf8ddfca13daa284cf276dc/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/93/SKYC.7775868381769951593.6.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/1/d/9/0/1d932bdbb74ac7dc85b77a4bbd809463.mp3?hdnea=exp=1796400538~acl=/api/1/1/1/d/9/0/1d932bdbb74ac7dc85b77a4bbd809463.mp3*~data=user_id=0,application_id=42~hmac=2a068c945044f1552ec2b0af6376e5a9114afdfd89295c5133e561500b3a9eb1",
+      "date": "2026-12-04",
+      "heure": 15,
+      "album": "Afro Trap Part. 7 (La puissance)",
+      "annee": 2016,
+      "start_ts": 1796398768,
+      "end_ts": 1796398904
+    },
+    {
+      "titre": "Sicario",
+      "artistes": "Timal",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/52ddc33db9967d6b66af15bdba0f92a5/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/29/SKYC.7982467215912131829.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/f/0/55f5e7d733a0b09a061f74f052528080.mp3?hdnea=exp=1796400539~acl=/api/1/1/5/5/f/0/55f5e7d733a0b09a061f74f052528080.mp3*~data=user_id=0,application_id=42~hmac=19df1f3114a9dfd762a5cd63a1447f500abf77354c75c3a6dca55baefef6b5e3",
+      "date": "2026-12-04",
+      "heure": 15,
+      "album": "Sicario",
+      "annee": 2026,
+      "start_ts": 1796398628,
+      "end_ts": 1796398772
+    },
+    {
+      "titre": "ca chauffe",
+      "artistes": "Gentlemen côté",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/47000cac2a3b78a00446e5dc1467fac3/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/45/SKYC.6190894445093729345.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/a/f/e/0/afe50681a4eac6ca8994225b17d9a8fe.mp3?hdnea=exp=1796400540~acl=/api/1/1/a/f/e/0/afe50681a4eac6ca8994225b17d9a8fe.mp3*~data=user_id=0,application_id=42~hmac=f3db75c07846129e2b4e74e0c270da6cf7a388c58df04f0872ebb16fde26e76a",
+      "date": "2026-12-04",
+      "heure": 15,
+      "album": "second souffle",
+      "annee": 2026,
+      "start_ts": 1796398445,
+      "end_ts": 1796398628
+    },
     {
       "titre": "Mélo Décalé",
       "artistes": null,
@@ -1381,84 +1459,6 @@
       "annee": 2026,
       "start_ts": 1796365385,
       "end_ts": 1796365532
-    },
-    {
-      "titre": "Maladie",
-      "artistes": "Mauvais djo",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/d739900fb556aa2e72a8f01e12f8b3eb/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/77/SKYC.7971299723176749977.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/0/e/9/0/0e92fe589cbcca9bd888da8153ab158a.mp3?hdnea=exp=1796369210~acl=/api/1/1/0/e/9/0/0e92fe589cbcca9bd888da8153ab158a.mp3*~data=user_id=0,application_id=42~hmac=266db0b4b3a97ad68a63fba5e655955d60364fff4614c6d620407e0dc46919c1",
-      "date": "2026-12-04",
-      "heure": 6,
-      "album": "Maladie",
-      "annee": 2026,
-      "start_ts": 1796364876,
-      "end_ts": 1796365062
-    },
-    {
-      "titre": "Rockabye",
-      "artistes": null,
-      "cover_deezer": null,
-      "cover_uri": "https://media.skyrock.fm/covers/27/SKYC.8277433708403328727.12.0.jpg",
-      "preview_mp3": null,
-      "date": "2026-12-04",
-      "heure": 5,
-      "album": null,
-      "annee": null,
-      "start_ts": 1796363509,
-      "end_ts": 1796363699
-    },
-    {
-      "titre": "ÇA CHAUFFE",
-      "artistes": "SDM",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/6fbcac43aeb93c95ae60aa652145caeb/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/45/SKYC.6190894445093729345.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/f/0/b7f7fb003d9924d194d5d26be0642f2f.mp3?hdnea=exp=1796294489~acl=/api/1/1/b/7/f/0/b7f7fb003d9924d194d5d26be0642f2f.mp3*~data=user_id=0,application_id=42~hmac=262c9fea40ec553c5f1e10e2f1f331de8cebed9e1009dee0a79b17ccb3b02eee",
-      "date": "2026-12-03",
-      "heure": 10,
-      "album": "IN INFINITUM",
-      "annee": 2026,
-      "start_ts": 1796293569,
-      "end_ts": 1796293752
-    },
-    {
-      "titre": "Ma Préféree",
-      "artistes": "Jul",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/ac1da12d735e5de8c983f83661ef99c9/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/87/SKYC.4642737940438058287.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/f/3/9/0/f399b8e973c7d1d3b7b2338afe83fb1b.mp3?hdnea=exp=1796294490~acl=/api/1/1/f/3/9/0/f399b8e973c7d1d3b7b2338afe83fb1b.mp3*~data=user_id=0,application_id=42~hmac=4cc4fb6d3271f33a13040f65a2081c68cb4771770adcb713afd07e0c23becefe",
-      "date": "2026-12-03",
-      "heure": 10,
-      "album": "Ma Préféree",
-      "annee": 2026,
-      "start_ts": 1796293453,
-      "end_ts": 1796293567
-    },
-    {
-      "titre": "4",
-      "artistes": "Mauvais djo",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/437940fa0dd0408cd00d0b444dca6f12/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/69/SKYC.4458488018929370369.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/1/4/1/0/141cc01b96098e3cd54828386846ef88.mp3?hdnea=exp=1796294491~acl=/api/1/1/1/4/1/0/141cc01b96098e3cd54828386846ef88.mp3*~data=user_id=0,application_id=42~hmac=9995c6fafac66abb609981db62cf809f5c46063764ecabafe51f1a5a37384745",
-      "date": "2026-12-03",
-      "heure": 10,
-      "album": "4",
-      "annee": 2026,
-      "start_ts": 1796293312,
-      "end_ts": 1796293450
-    },
-    {
-      "titre": "Allo Doudou",
-      "artistes": "Niska",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/fcc8837889bc5a79ef98d7b357a30b28/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/49/SKYC.8256059233559435449.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/1/0/3f10242997986c96578bca72d6f41bfb.mp3?hdnea=exp=1796294492~acl=/api/1/1/3/f/1/0/3f10242997986c96578bca72d6f41bfb.mp3*~data=user_id=0,application_id=42~hmac=540de292f3c8c1df75d29c95c357d8166d34976e1828369231c39d1e725d98ae",
-      "date": "2026-12-03",
-      "heure": 10,
-      "album": "Allo Doudou",
-      "annee": 2026,
-      "start_ts": 1796292731,
-      "end_ts": 1796292898
     }
   ]
 }
