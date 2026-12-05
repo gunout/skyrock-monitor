@@ -1,14 +1,14 @@
 {
-  "genere_le": "2026-12-05T03:51:51.688979",
-  "genere_ts": 1796442711,
+  "genere_le": "2026-12-05T12:41:03.215595",
+  "genere_ts": 1796474463,
   "volume": {
-    "nb_diffusions": 1572,
+    "nb_diffusions": 1578,
     "nb_artistes": 278,
-    "nb_titres": 324,
+    "nb_titres": 326,
     "premiere_date": "2026-09-28",
     "derniere_date": "2026-12-05",
-    "heures_antenne": 77.06,
-    "duree_moy_s": 176.5
+    "heures_antenne": 77.34,
+    "duree_moy_s": 176.4
   },
   "top_artistes": [
     {
@@ -37,9 +37,9 @@
     },
     {
       "artistes": "Timal",
-      "nb_diffusions": 60,
+      "nb_diffusions": 61,
       "titres_differents": 1,
-      "minutes_antenne": 143.7
+      "minutes_antenne": 146.1
     },
     {
       "artistes": "GIMS",
@@ -154,8 +154,8 @@
     {
       "artistes": "Timal",
       "titre": "Sicario",
-      "nb_diffusions": 60,
-      "minutes_antenne": 143.7
+      "nb_diffusions": 61,
+      "minutes_antenne": 146.1
     },
     {
       "artistes": "Rusky",
@@ -230,6 +230,12 @@
       "minutes_antenne": 70.0
     },
     {
+      "artistes": "Le Crime",
+      "titre": "Bodycount",
+      "nb_diffusions": 25,
+      "minutes_antenne": 62.5
+    },
+    {
       "artistes": "Tiakola",
       "titre": "La Nocturne",
       "nb_diffusions": 25,
@@ -240,12 +246,6 @@
       "titre": "CYBERTESLA",
       "nb_diffusions": 24,
       "minutes_antenne": 69.6
-    },
-    {
-      "artistes": "Le Crime",
-      "titre": "Bodycount",
-      "nb_diffusions": 24,
-      "minutes_antenne": 60.0
     },
     {
       "artistes": "Gambi",
@@ -305,7 +305,7 @@
     },
     {
       "heure": 12,
-      "nb_diffusions": 38
+      "nb_diffusions": 44
     },
     {
       "heure": 13,
@@ -695,8 +695,8 @@
     },
     {
       "date": "2026-12-05",
-      "nb_diffusions": 6,
-      "titres_differents": 6
+      "nb_diffusions": 12,
+      "titres_differents": 11
     }
   ],
   "semaine": [
@@ -726,7 +726,7 @@
     },
     {
       "jour": "Samedi",
-      "nb_diffusions": 293
+      "nb_diffusions": 299
     }
   ],
   "recurrents": [
@@ -751,8 +751,8 @@
     {
       "artistes": "Timal",
       "nb_jours": 40,
-      "nb_diffusions": 60,
-      "minutes": 143.7
+      "nb_diffusions": 61,
+      "minutes": 146.1
     },
     {
       "artistes": "KAROL G",
@@ -845,10 +845,10 @@
       "minutes": 67.5
     },
     {
-      "artistes": "Tame Impala",
+      "artistes": "Le Crime",
       "nb_jours": 19,
-      "nb_diffusions": 23,
-      "minutes": 78.2
+      "nb_diffusions": 25,
+      "minutes": 62.5
     }
   ],
   "titres_recurrents": [
@@ -874,7 +874,7 @@
       "artistes": "Timal",
       "titre": "Sicario",
       "nb_jours": 40,
-      "nb_diffusions": 60
+      "nb_diffusions": 61
     },
     {
       "artistes": "KAROL G",
@@ -963,8 +963,8 @@
     {
       "artistes": "Le Crime",
       "titre": "Bodycount",
-      "nb_jours": 18,
-      "nb_diffusions": 24
+      "nb_jours": 19,
+      "nb_diffusions": 25
     },
     {
       "artistes": "Christophe Maé",
@@ -976,8 +976,8 @@
   "diversifies": [
     {
       "artistes": "Jul",
-      "nb_titres_differents": 7,
-      "nb_diffusions": 10
+      "nb_titres_differents": 8,
+      "nb_diffusions": 11
     },
     {
       "artistes": "Mauvais djo",
@@ -1090,7 +1090,7 @@
   "annees": [
     {
       "annee": 2026,
-      "nb_diffusions": 940
+      "nb_diffusions": 945
     },
     {
       "annee": 2025,
@@ -1102,7 +1102,7 @@
     },
     {
       "annee": 2023,
-      "nb_diffusions": 46
+      "nb_diffusions": 47
     },
     {
       "annee": 2022,
@@ -1212,11 +1212,11 @@
   "explicit": [
     {
       "type_contenu": "Clean",
-      "nb": 797
+      "nb": 799
     },
     {
       "type_contenu": "Explicit",
-      "nb": 773
+      "nb": 777
     }
   ],
   "albums": [
@@ -1233,7 +1233,7 @@
     {
       "album": "Sicario",
       "artistes": "Timal",
-      "nb_diffusions": 63
+      "nb_diffusions": 64
     },
     {
       "album": "Mélo Décalé",
@@ -1306,13 +1306,13 @@
       "nb_diffusions": 25
     },
     {
-      "album": "Wagyu",
-      "artistes": "Mattie",
-      "nb_diffusions": 24
-    },
-    {
       "album": "Casus Belli",
       "artistes": "Le Crime",
+      "nb_diffusions": 25
+    },
+    {
+      "album": "Wagyu",
+      "artistes": "Mattie",
       "nb_diffusions": 24
     },
     {
@@ -1322,19 +1322,97 @@
     }
   ],
   "dernier_morceau": {
-    "titre": "Jet Lag",
-    "artistes": "Tiakola",
-    "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/20e710fb1b502101b9ec74833e66a310/250x250-000000-80-0-0.jpg",
-    "cover_uri": "https://media.skyrock.fm/covers/37/SKYC.8486215703553217237.3.0.jpg",
-    "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/a/0/42a854aba9e3cadf507fa40d897f7243.mp3?hdnea=exp=1796443605~acl=/api/1/1/4/2/a/0/42a854aba9e3cadf507fa40d897f7243.mp3*~data=user_id=0,application_id=42~hmac=d537a9b6d572a2a8f756cfb5e30d78f52f75d0b736802c630cbfbe3cbc717e83",
+    "titre": "Histoire sans fin",
+    "artistes": "Yuston XIII",
+    "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/0320c80da8cd52114919d1bdf3101795/250x250-000000-80-0-0.jpg",
+    "cover_uri": "https://media.skyrock.fm/covers/17/SKYC.8319135071480864717.3.0.jpg",
+    "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/2/0/a12fa4a543653dde335b14dd5b192df9.mp3?hdnea=exp=1796475356~acl=/api/1/1/a/1/2/0/a12fa4a543653dde335b14dd5b192df9.mp3*~data=user_id=0,application_id=42~hmac=8afdd3f305ae1f6146834918743c31ce3494ec4b89347d4c0d0e4f17a4bc9707",
     "date": "2026-12-05",
-    "heure": 3,
-    "album": "WpointM",
+    "heure": 12,
+    "album": "Les Enfants du Chaos",
     "annee": 2026,
-    "start_ts": 1796442584,
-    "end_ts": 1796442759
+    "start_ts": 1796474405,
+    "end_ts": 1796474610
   },
   "derniers_morceaux": [
+    {
+      "titre": "Histoire sans fin",
+      "artistes": "Yuston XIII",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/0320c80da8cd52114919d1bdf3101795/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/17/SKYC.8319135071480864717.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/2/0/a12fa4a543653dde335b14dd5b192df9.mp3?hdnea=exp=1796475356~acl=/api/1/1/a/1/2/0/a12fa4a543653dde335b14dd5b192df9.mp3*~data=user_id=0,application_id=42~hmac=8afdd3f305ae1f6146834918743c31ce3494ec4b89347d4c0d0e4f17a4bc9707",
+      "date": "2026-12-05",
+      "heure": 12,
+      "album": "Les Enfants du Chaos",
+      "annee": 2026,
+      "start_ts": 1796474405,
+      "end_ts": 1796474610
+    },
+    {
+      "titre": "Sicario",
+      "artistes": "Timal",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/52ddc33db9967d6b66af15bdba0f92a5/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/29/SKYC.7982467215912131829.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/f/0/55f5e7d733a0b09a061f74f052528080.mp3?hdnea=exp=1796475357~acl=/api/1/1/5/5/f/0/55f5e7d733a0b09a061f74f052528080.mp3*~data=user_id=0,application_id=42~hmac=c70803f0aa20f2bc3057be86d25880badf31244a5743432f8181fdb29e2cd1ba",
+      "date": "2026-12-05",
+      "heure": 12,
+      "album": "Sicario",
+      "annee": 2026,
+      "start_ts": 1796474247,
+      "end_ts": 1796474391
+    },
+    {
+      "titre": "Bodycount",
+      "artistes": "Le Crime",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/fa93568232a634fba9e698b3f3e5eab8/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/43/SKYC.3332674691255591243.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/a/0/48a9ad5c6317901ff920b559968668db.mp3?hdnea=exp=1796475358~acl=/api/1/1/4/8/a/0/48a9ad5c6317901ff920b559968668db.mp3*~data=user_id=0,application_id=42~hmac=3c14e8facb0668feaf6ed31364a9b0c1abea531ad65ec3543de8984a479e3f73",
+      "date": "2026-12-05",
+      "heure": 12,
+      "album": "Casus Belli",
+      "annee": 2026,
+      "start_ts": 1796474096,
+      "end_ts": 1796474246
+    },
+    {
+      "titre": "FE!N (feat. Playboi Carti)",
+      "artistes": "Travis Scott",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/6d7164fecb39ddee0cb15952e750d907/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/75/SKYC.8770411677630653975.14.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/c/0/47c5acbdd0e0b218700ae15e0a5f34a0.mp3?hdnea=exp=1796475359~acl=/api/1/1/4/7/c/0/47c5acbdd0e0b218700ae15e0a5f34a0.mp3*~data=user_id=0,application_id=42~hmac=145c28fea84752d5e6bbe91edee8248c0a9ef8be5f2e45b68c1b4c0caa682a6c",
+      "date": "2026-12-05",
+      "heure": 12,
+      "album": "UTOPIA",
+      "annee": 2023,
+      "start_ts": 1796473906,
+      "end_ts": 1796474096
+    },
+    {
+      "titre": "ca chauffe",
+      "artistes": "Gentlemen côté",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/47000cac2a3b78a00446e5dc1467fac3/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/45/SKYC.6190894445093729345.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/a/f/e/0/afe50681a4eac6ca8994225b17d9a8fe.mp3?hdnea=exp=1796475360~acl=/api/1/1/a/f/e/0/afe50681a4eac6ca8994225b17d9a8fe.mp3*~data=user_id=0,application_id=42~hmac=b76898fffa65fc997f69d3e0884a547fb79cafa3b52256b6b179b64b708e8694",
+      "date": "2026-12-05",
+      "heure": 12,
+      "album": "second souffle",
+      "annee": 2026,
+      "start_ts": 1796473706,
+      "end_ts": 1796473889
+    },
+    {
+      "titre": "Ma préférée",
+      "artistes": "Jul",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/5e7892d770f27e5462aa8518cbbd9d66/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/87/SKYC.4642737940438058287.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/d/0/6ad4427da82d158edfeca827097cda3f.mp3?hdnea=exp=1796475361~acl=/api/1/1/6/a/d/0/6ad4427da82d158edfeca827097cda3f.mp3*~data=user_id=0,application_id=42~hmac=c6e68b5a88c03a385e85a6cca1bcc9ac5f6a533811db70d1202fb4d6362cd0d6",
+      "date": "2026-12-05",
+      "heure": 12,
+      "album": "Rien à prouver",
+      "annee": 2026,
+      "start_ts": 1796473597,
+      "end_ts": 1796473711
+    },
     {
       "titre": "Jet Lag",
       "artistes": "Tiakola",
@@ -1386,84 +1464,6 @@
       "annee": 2026,
       "start_ts": 1796441957,
       "end_ts": 1796442101
-    },
-    {
-      "titre": "Séminaire",
-      "artistes": "Bello&Dallas",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/7892b6cbd78bac873b5726e6b02c7a0b/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/15/SKYC.5667608777172190515.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/3/d/5/0/3d509b56eac5cdec393e4154e7e04f01.mp3?hdnea=exp=1796443609~acl=/api/1/1/3/d/5/0/3d509b56eac5cdec393e4154e7e04f01.mp3*~data=user_id=0,application_id=42~hmac=bee874399f1041f2b54c8eedb12ec300a0e30d4a2316b42c5b9156ec9c9c8f5e",
-      "date": "2026-12-05",
-      "heure": 3,
-      "album": "Sarah B.",
-      "annee": 2026,
-      "start_ts": 1796441807,
-      "end_ts": 1796441957
-    },
-    {
-      "titre": "Housewife",
-      "artistes": "Tate McRae",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/0717657c0f9540946fb9813d3383a500/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/55/SKYC.6016851445615456755.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/1/6/7/0/1672d9dbdaeeb422f702c5cf4a009242.mp3?hdnea=exp=1796443610~acl=/api/1/1/1/6/7/0/1672d9dbdaeeb422f702c5cf4a009242.mp3*~data=user_id=0,application_id=42~hmac=00acedc8b8c4cf6f5f78759df6e499a5b226d6a4ff84991b619416f8343f8c57",
-      "date": "2026-12-05",
-      "heure": 3,
-      "album": "Housewife",
-      "annee": 2026,
-      "start_ts": 1796441602,
-      "end_ts": 1796441807
-    },
-    {
-      "titre": "Mélo Décalé",
-      "artistes": null,
-      "cover_deezer": null,
-      "cover_uri": "https://media.skyrock.fm/covers/41/SKYC.6643135837901240041.7.0.jpg",
-      "preview_mp3": null,
-      "date": "2026-12-04",
-      "heure": 22,
-      "album": null,
-      "annee": null,
-      "start_ts": 1796424051,
-      "end_ts": 1796424232
-    },
-    {
-      "titre": "Dedans",
-      "artistes": "L2B",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/29127c7c19241ef4cdbe1833bd4e47fe/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/43/SKYC.3302495184547110643.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/b/0/57bac0025114fd8ec54c4752e35252b8.mp3?hdnea=exp=1796425338~acl=/api/1/1/5/7/b/0/57bac0025114fd8ec54c4752e35252b8.mp3*~data=user_id=0,application_id=42~hmac=79e97cdfa33f4c9bc4f8482a69815fc1eb823b879791b789d1cd537501ca65c4",
-      "date": "2026-12-04",
-      "heure": 21,
-      "album": "FAST LIFE",
-      "annee": 2026,
-      "start_ts": 1796421436,
-      "end_ts": 1796421604
-    },
-    {
-      "titre": "Pineapple",
-      "artistes": null,
-      "cover_deezer": null,
-      "cover_uri": "https://media.skyrock.fm/covers/53/SKYC.3457561682975328453.3.0.jpg",
-      "preview_mp3": null,
-      "date": "2026-12-04",
-      "heure": 21,
-      "album": null,
-      "annee": null,
-      "start_ts": 1796419028,
-      "end_ts": 1796419149
-    },
-    {
-      "titre": "Fille à Papa",
-      "artistes": "Vacra",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/82913d7ecc1098214160f256ac7bc0a1/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/70/SKYC.7319706733645831170.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/9/0/b79deba190903c900940fb9ab9b8ef9f.mp3?hdnea=exp=1796425340~acl=/api/1/1/b/7/9/0/b79deba190903c900940fb9ab9b8ef9f.mp3*~data=user_id=0,application_id=42~hmac=69abfe79a873e9e7871142c14f9e8fa67b960607fb4caa2948085a4ec2b52bd8",
-      "date": "2026-12-04",
-      "heure": 20,
-      "album": "Fille à Papa",
-      "annee": 2026,
-      "start_ts": 1796416834,
-      "end_ts": 1796417000
     }
   ]
 }
