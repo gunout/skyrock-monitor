@@ -1,27 +1,27 @@
 {
-  "genere_le": "2026-12-04T22:47:23.290764",
-  "genere_ts": 1796424443,
+  "genere_le": "2026-12-05T03:51:51.688979",
+  "genere_ts": 1796442711,
   "volume": {
-    "nb_diffusions": 1566,
-    "nb_artistes": 277,
-    "nb_titres": 323,
+    "nb_diffusions": 1572,
+    "nb_artistes": 278,
+    "nb_titres": 324,
     "premiere_date": "2026-09-28",
-    "derniere_date": "2026-12-04",
-    "heures_antenne": 76.77,
+    "derniere_date": "2026-12-05",
+    "heures_antenne": 77.06,
     "duree_moy_s": 176.5
   },
   "top_artistes": [
     {
       "artistes": "Tiakola",
-      "nb_diffusions": 93,
+      "nb_diffusions": 94,
       "titres_differents": 3,
-      "minutes_antenne": 264.2
+      "minutes_antenne": 267.1
     },
     {
       "artistes": "Vacra",
-      "nb_diffusions": 69,
+      "nb_diffusions": 70,
       "titres_differents": 1,
-      "minutes_antenne": 190.9
+      "minutes_antenne": 193.7
     },
     {
       "artistes": "KAROL G",
@@ -37,9 +37,9 @@
     },
     {
       "artistes": "Timal",
-      "nb_diffusions": 59,
+      "nb_diffusions": 60,
       "titres_differents": 1,
-      "minutes_antenne": 141.3
+      "minutes_antenne": 143.7
     },
     {
       "artistes": "GIMS",
@@ -136,8 +136,8 @@
     {
       "artistes": "Vacra",
       "titre": "Fille à Papa",
-      "nb_diffusions": 69,
-      "minutes_antenne": 190.9
+      "nb_diffusions": 70,
+      "minutes_antenne": 193.7
     },
     {
       "artistes": "Leto",
@@ -154,8 +154,8 @@
     {
       "artistes": "Timal",
       "titre": "Sicario",
-      "nb_diffusions": 59,
-      "minutes_antenne": 141.3
+      "nb_diffusions": 60,
+      "minutes_antenne": 143.7
     },
     {
       "artistes": "Rusky",
@@ -269,7 +269,7 @@
     },
     {
       "heure": 3,
-      "nb_diffusions": 66
+      "nb_diffusions": 72
     },
     {
       "heure": 4,
@@ -692,6 +692,11 @@
       "date": "2026-12-04",
       "nb_diffusions": 18,
       "titres_differents": 14
+    },
+    {
+      "date": "2026-12-05",
+      "nb_diffusions": 6,
+      "titres_differents": 6
     }
   ],
   "semaine": [
@@ -721,21 +726,21 @@
     },
     {
       "jour": "Samedi",
-      "nb_diffusions": 287
+      "nb_diffusions": 293
     }
   ],
   "recurrents": [
     {
       "artistes": "Tiakola",
-      "nb_jours": 52,
-      "nb_diffusions": 93,
-      "minutes": 264.2
+      "nb_jours": 53,
+      "nb_diffusions": 94,
+      "minutes": 267.1
     },
     {
       "artistes": "Vacra",
-      "nb_jours": 47,
-      "nb_diffusions": 69,
-      "minutes": 190.9
+      "nb_jours": 48,
+      "nb_diffusions": 70,
+      "minutes": 193.7
     },
     {
       "artistes": "Leto",
@@ -745,9 +750,9 @@
     },
     {
       "artistes": "Timal",
-      "nb_jours": 39,
-      "nb_diffusions": 59,
-      "minutes": 141.3
+      "nb_jours": 40,
+      "nb_diffusions": 60,
+      "minutes": 143.7
     },
     {
       "artistes": "KAROL G",
@@ -850,8 +855,8 @@
     {
       "artistes": "Vacra",
       "titre": "Fille à Papa",
-      "nb_jours": 47,
-      "nb_diffusions": 69
+      "nb_jours": 48,
+      "nb_diffusions": 70
     },
     {
       "artistes": "Leto",
@@ -868,8 +873,8 @@
     {
       "artistes": "Timal",
       "titre": "Sicario",
-      "nb_jours": 39,
-      "nb_diffusions": 59
+      "nb_jours": 40,
+      "nb_diffusions": 60
     },
     {
       "artistes": "KAROL G",
@@ -997,7 +1002,7 @@
     {
       "artistes": "Tiakola",
       "nb_titres_differents": 3,
-      "nb_diffusions": 93
+      "nb_diffusions": 94
     },
     {
       "artistes": "KAROL G",
@@ -1085,7 +1090,7 @@
   "annees": [
     {
       "annee": 2026,
-      "nb_diffusions": 935
+      "nb_diffusions": 940
     },
     {
       "annee": 2025,
@@ -1129,7 +1134,7 @@
     },
     {
       "annee": 2015,
-      "nb_diffusions": 4
+      "nb_diffusions": 5
     },
     {
       "annee": 2014,
@@ -1207,18 +1212,18 @@
   "explicit": [
     {
       "type_contenu": "Clean",
-      "nb": 795
+      "nb": 797
     },
     {
       "type_contenu": "Explicit",
-      "nb": 769
+      "nb": 773
     }
   ],
   "albums": [
     {
       "album": "Fille à Papa",
       "artistes": "Vacra",
-      "nb_diffusions": 69
+      "nb_diffusions": 70
     },
     {
       "album": "Pineapple",
@@ -1228,7 +1233,7 @@
     {
       "album": "Sicario",
       "artistes": "Timal",
-      "nb_diffusions": 62
+      "nb_diffusions": 63
     },
     {
       "album": "Mélo Décalé",
@@ -1261,14 +1266,14 @@
       "nb_diffusions": 35
     },
     {
-      "album": "Allo Doudou",
-      "artistes": "Niska",
+      "album": "WpointM",
+      "artistes": "Tiakola",
       "nb_diffusions": 33
     },
     {
-      "album": "WpointM",
-      "artistes": "Tiakola",
-      "nb_diffusions": 32
+      "album": "Allo Doudou",
+      "artistes": "Niska",
+      "nb_diffusions": 33
     },
     {
       "album": "Loser",
@@ -1317,19 +1322,97 @@
     }
   ],
   "dernier_morceau": {
-    "titre": "Mélo Décalé",
-    "artistes": null,
-    "cover_deezer": null,
-    "cover_uri": "https://media.skyrock.fm/covers/41/SKYC.6643135837901240041.7.0.jpg",
-    "preview_mp3": null,
-    "date": "2026-12-04",
-    "heure": 22,
-    "album": null,
-    "annee": null,
-    "start_ts": 1796424051,
-    "end_ts": 1796424232
+    "titre": "Jet Lag",
+    "artistes": "Tiakola",
+    "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/20e710fb1b502101b9ec74833e66a310/250x250-000000-80-0-0.jpg",
+    "cover_uri": "https://media.skyrock.fm/covers/37/SKYC.8486215703553217237.3.0.jpg",
+    "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/a/0/42a854aba9e3cadf507fa40d897f7243.mp3?hdnea=exp=1796443605~acl=/api/1/1/4/2/a/0/42a854aba9e3cadf507fa40d897f7243.mp3*~data=user_id=0,application_id=42~hmac=d537a9b6d572a2a8f756cfb5e30d78f52f75d0b736802c630cbfbe3cbc717e83",
+    "date": "2026-12-05",
+    "heure": 3,
+    "album": "WpointM",
+    "annee": 2026,
+    "start_ts": 1796442584,
+    "end_ts": 1796442759
   },
   "derniers_morceaux": [
+    {
+      "titre": "Jet Lag",
+      "artistes": "Tiakola",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/20e710fb1b502101b9ec74833e66a310/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/37/SKYC.8486215703553217237.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/a/0/42a854aba9e3cadf507fa40d897f7243.mp3?hdnea=exp=1796443605~acl=/api/1/1/4/2/a/0/42a854aba9e3cadf507fa40d897f7243.mp3*~data=user_id=0,application_id=42~hmac=d537a9b6d572a2a8f756cfb5e30d78f52f75d0b736802c630cbfbe3cbc717e83",
+      "date": "2026-12-05",
+      "heure": 3,
+      "album": "WpointM",
+      "annee": 2026,
+      "start_ts": 1796442584,
+      "end_ts": 1796442759
+    },
+    {
+      "titre": "I've Got A Feeling (Remastered 2009)",
+      "artistes": "The Beatles",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/fcf05300b7c17ec77a6d01028a4bef61/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/20/SKYC.991020745661725420.8.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/0/0/b506e1cea450bf2c035eecd032f68add.mp3?hdnea=exp=1796443606~acl=/api/1/1/b/5/0/0/b506e1cea450bf2c035eecd032f68add.mp3*~data=user_id=0,application_id=42~hmac=155a2350eb8116d402a756e983e02c55d2fda6a69cd9232f257a413a89c16fd1",
+      "date": "2026-12-05",
+      "heure": 3,
+      "album": "Let It Be (Remastered 2009)",
+      "annee": 2015,
+      "start_ts": 1796442375,
+      "end_ts": 1796442587
+    },
+    {
+      "titre": "Fille à Papa",
+      "artistes": "Vacra",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/82913d7ecc1098214160f256ac7bc0a1/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/70/SKYC.7319706733645831170.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/9/0/b79deba190903c900940fb9ab9b8ef9f.mp3?hdnea=exp=1796443607~acl=/api/1/1/b/7/9/0/b79deba190903c900940fb9ab9b8ef9f.mp3*~data=user_id=0,application_id=42~hmac=5a88c66a88989d31e92163fb439cdcf8e590e0b1ff863e9e3ba6e80aafe50c44",
+      "date": "2026-12-05",
+      "heure": 3,
+      "album": "Fille à Papa",
+      "annee": 2026,
+      "start_ts": 1796442209,
+      "end_ts": 1796442375
+    },
+    {
+      "titre": "Sicario",
+      "artistes": "Timal",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/52ddc33db9967d6b66af15bdba0f92a5/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/29/SKYC.7982467215912131829.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/f/0/55f5e7d733a0b09a061f74f052528080.mp3?hdnea=exp=1796443608~acl=/api/1/1/5/5/f/0/55f5e7d733a0b09a061f74f052528080.mp3*~data=user_id=0,application_id=42~hmac=419a8946a7ea7702af3cd57ad30cd8c496ac7a395b8261bd08aa62a35ac37aac",
+      "date": "2026-12-05",
+      "heure": 3,
+      "album": "Sicario",
+      "annee": 2026,
+      "start_ts": 1796441957,
+      "end_ts": 1796442101
+    },
+    {
+      "titre": "Séminaire",
+      "artistes": "Bello&Dallas",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/7892b6cbd78bac873b5726e6b02c7a0b/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/15/SKYC.5667608777172190515.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/3/d/5/0/3d509b56eac5cdec393e4154e7e04f01.mp3?hdnea=exp=1796443609~acl=/api/1/1/3/d/5/0/3d509b56eac5cdec393e4154e7e04f01.mp3*~data=user_id=0,application_id=42~hmac=bee874399f1041f2b54c8eedb12ec300a0e30d4a2316b42c5b9156ec9c9c8f5e",
+      "date": "2026-12-05",
+      "heure": 3,
+      "album": "Sarah B.",
+      "annee": 2026,
+      "start_ts": 1796441807,
+      "end_ts": 1796441957
+    },
+    {
+      "titre": "Housewife",
+      "artistes": "Tate McRae",
+      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/0717657c0f9540946fb9813d3383a500/250x250-000000-80-0-0.jpg",
+      "cover_uri": "https://media.skyrock.fm/covers/55/SKYC.6016851445615456755.3.0.jpg",
+      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/1/6/7/0/1672d9dbdaeeb422f702c5cf4a009242.mp3?hdnea=exp=1796443610~acl=/api/1/1/1/6/7/0/1672d9dbdaeeb422f702c5cf4a009242.mp3*~data=user_id=0,application_id=42~hmac=00acedc8b8c4cf6f5f78759df6e499a5b226d6a4ff84991b619416f8343f8c57",
+      "date": "2026-12-05",
+      "heure": 3,
+      "album": "Housewife",
+      "annee": 2026,
+      "start_ts": 1796441602,
+      "end_ts": 1796441807
+    },
     {
       "titre": "Mélo Décalé",
       "artistes": null,
@@ -1381,84 +1464,6 @@
       "annee": 2026,
       "start_ts": 1796416834,
       "end_ts": 1796417000
-    },
-    {
-      "titre": "Sicario",
-      "artistes": "Timal",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/52ddc33db9967d6b66af15bdba0f92a5/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/29/SKYC.7982467215912131829.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/f/0/55f5e7d733a0b09a061f74f052528080.mp3?hdnea=exp=1796425341~acl=/api/1/1/5/5/f/0/55f5e7d733a0b09a061f74f052528080.mp3*~data=user_id=0,application_id=42~hmac=8bf0c558524456cf17c942084c4d8b2cf096bd09179e3a61bfaf1be501a2303d",
-      "date": "2026-12-04",
-      "heure": 19,
-      "album": "Sicario",
-      "annee": 2026,
-      "start_ts": 1796414284,
-      "end_ts": 1796414428
-    },
-    {
-      "titre": "Cote à la hausse",
-      "artistes": null,
-      "cover_deezer": null,
-      "cover_uri": "https://media.skyrock.fm/covers/44/SKYC.5109259984070212944.3.0.jpg",
-      "preview_mp3": null,
-      "date": "2026-12-04",
-      "heure": 19,
-      "album": null,
-      "annee": null,
-      "start_ts": 1796411705,
-      "end_ts": 1796411856
-    },
-    {
-      "titre": "Cote à la hausse",
-      "artistes": null,
-      "cover_deezer": null,
-      "cover_uri": "https://media.skyrock.fm/covers/44/SKYC.5109259984070212944.3.0.jpg",
-      "preview_mp3": null,
-      "date": "2026-12-04",
-      "heure": 15,
-      "album": null,
-      "annee": null,
-      "start_ts": 1796399604,
-      "end_ts": 1796399725
-    },
-    {
-      "titre": "Allo Doudou",
-      "artistes": "Niska",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/fcc8837889bc5a79ef98d7b357a30b28/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/49/SKYC.8256059233559435449.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/1/0/3f10242997986c96578bca72d6f41bfb.mp3?hdnea=exp=1796400536~acl=/api/1/1/3/f/1/0/3f10242997986c96578bca72d6f41bfb.mp3*~data=user_id=0,application_id=42~hmac=7c1f7426b891e43acc0cc5a723813b9632175b63fdc90bfc930916059bdd9f0c",
-      "date": "2026-12-04",
-      "heure": 15,
-      "album": "Allo Doudou",
-      "annee": 2026,
-      "start_ts": 1796399079,
-      "end_ts": 1796399246
-    },
-    {
-      "titre": "Cuenta (feat. Meryl & Shay)",
-      "artistes": "Ronisia",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/c4417a5dda608ec67e1489f51f08071e/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/50/SKYC.8214404010250591650.3.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/8/0/64867d87bb0b5554df920efbd8c11f15.mp3?hdnea=exp=1796400537~acl=/api/1/1/6/4/8/0/64867d87bb0b5554df920efbd8c11f15.mp3*~data=user_id=0,application_id=42~hmac=bc86e0a9e293232cb1a57b9f9bbec22c373610fb7aa4c1ce5814f4fb2556e9bc",
-      "date": "2026-12-04",
-      "heure": 15,
-      "album": "Cuenta (feat. Meryl & Shay)",
-      "annee": 2026,
-      "start_ts": 1796398903,
-      "end_ts": 1796399083
-    },
-    {
-      "titre": "Afro Trap Pt. 7 (La puissance)",
-      "artistes": "MHD",
-      "cover_deezer": "https://cdn-images.dzcdn.net/images/cover/8146ee6deaf8ddfca13daa284cf276dc/250x250-000000-80-0-0.jpg",
-      "cover_uri": "https://media.skyrock.fm/covers/93/SKYC.7775868381769951593.6.0.jpg",
-      "preview_mp3": "https://cdnt-preview.dzcdn.net/api/1/1/1/d/9/0/1d932bdbb74ac7dc85b77a4bbd809463.mp3?hdnea=exp=1796400538~acl=/api/1/1/1/d/9/0/1d932bdbb74ac7dc85b77a4bbd809463.mp3*~data=user_id=0,application_id=42~hmac=2a068c945044f1552ec2b0af6376e5a9114afdfd89295c5133e561500b3a9eb1",
-      "date": "2026-12-04",
-      "heure": 15,
-      "album": "Afro Trap Part. 7 (La puissance)",
-      "annee": 2016,
-      "start_ts": 1796398768,
-      "end_ts": 1796398904
     }
   ]
 }
